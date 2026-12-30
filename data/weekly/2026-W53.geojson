@@ -1,9 +1,9 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-30T05:00:32.526881+08:00",
-    "total_features": 227,
-    "this_weekend_count": 125
+    "generated_at": "2026-12-31T05:00:31.803863+08:00",
+    "total_features": 259,
+    "this_weekend_count": 134
   },
   "features": [
     {
@@ -28,7 +28,7 @@
           "end": "2027-02-14"
         },
         "business_hours": "",
-        "summary": "台北 · CITYLINK松山壹號店 (45天後)",
+        "summary": "台北 · CITYLINK松山壹號店 (44天後)",
         "source_url": "https://wekengo.tw/event/owqNlr/chun-shi-ji-xin-dong-zhi-zao-suo-citylink-song-shan-yi-hao-d",
         "tags": [],
         "image_url": "https://static.wixstatic.com/media/fea5bf_6fc26a3981b847738d0ad5ba7427b7e4~mv2.png/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
@@ -56,7 +56,7 @@
           "end": "2027-02-13"
         },
         "business_hours": "",
-        "summary": "新北 · 泰山分館 (45天後)",
+        "summary": "新北 · 泰山分館 (44天後)",
         "source_url": "https://wekengo.tw/event/5MIcQZ/tai-shan-fen-guan-116-nian-han-jia-zhu-ti-huo-dong-213-liu-j",
         "tags": [],
         "image_url": "https://atpass.ntpclib.gov.tw/images/67dfa6d22617472492c799619b388b0f?imgKey=OzddXOTSs3GowI3whT%2Fzw%2BGgPOM6v5Fz3mdhK8nOboaSH9n3VXYn%2FtvLt3ltvTXBFFXCLbXrJlI%3D"
@@ -84,7 +84,7 @@
           "end": "2027-02-10"
         },
         "business_hours": "",
-        "summary": "新北 · 中和員山分館 (42天後)",
+        "summary": "新北 · 中和員山分館 (41天後)",
         "source_url": "https://wekengo.tw/event/cpXLua/zhong-he-yuan-shan-fen-guan-2027-nian-xin-chun-yue-du-huo-do",
         "tags": [
           "農曆春節連假"
@@ -175,7 +175,7 @@
           "end": "2027-02-28"
         },
         "business_hours": "",
-        "summary": "台北 · 內湖樂活公園 (34天後)",
+        "summary": "台北 · 內湖樂活公園 (33天後)",
         "source_url": "https://wekengo.tw/event/pboFkl/2027-le-huo-ye-ying-ji",
         "tags": [
           "農曆春節連假",
@@ -206,10 +206,38 @@
           "end": "2027-01-31"
         },
         "business_hours": "",
-        "summary": "台北 · 華山繪本之森 BOOK STORE (32天後)",
+        "summary": "台北 · 華山繪本之森 BOOK STORE (31天後)",
         "source_url": "https://wekengo.tw/event/5nvcQZ/2027-hua-shan-hui-ben-zhi-sen-1-yue-cai-shi-zi-zi-shuo-gu-sh",
         "tags": [],
         "image_url": "https://static.accupass.com/eventbanner/2611250526041288339800_P520x260.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "582bc665b7ce",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.525448,
+          25.020202
+        ]
+      },
+      "properties": {
+        "title": "客家香料懷香囊香包體驗 親子手作",
+        "category": "親子",
+        "categories": [
+          "親子"
+        ],
+        "venue_name": "臺北市客家文化主題公園",
+        "period": {
+          "start": "2027-01-31",
+          "end": "2027-01-31"
+        },
+        "business_hours": "",
+        "summary": "台北 · 臺北市客家文化主題公園 (31天後)",
+        "source_url": "https://wekengo.tw/event/LXPnpH/dong-ling-qin-zi-huo-dong-ke-jia-xiang-liao-huai-xiang-nang",
+        "tags": [],
+        "image_url": "https://ssl.thcp.org.tw/uploads/events/yBYsuJkXLcBfBAK4cmaQ3cGlXw1wbl.png"
       }
     },
     {
@@ -234,7 +262,7 @@
           "end": "2027-01-31"
         },
         "business_hours": "",
-        "summary": "新北 · 府中15 新北市紀錄片放映院 (32天後)",
+        "summary": "新北 · 府中15 新北市紀錄片放映院 (31天後)",
         "source_url": "https://wekengo.tw/event/nr0nqf/xue-guo-qi-yu-ji",
         "tags": [],
         "image_url": "https://www.fuzhong15.ntpc.gov.tw/files/file_pool/1/0q352040964955440420/%e9%9b%aa%e5%9c%8b%e5%a5%87%e9%81%87%e8%a8%98%20%281%29%20%281%29.jpeg"
@@ -262,7 +290,7 @@
           "end": "2027-04-18"
         },
         "business_hours": "",
-        "summary": "台北 · 松山文創園區 1號倉庫 (31天後)",
+        "summary": "台北 · 松山文創園區 1號倉庫 (30天後)",
         "source_url": "https://wekengo.tw/event/rPEVCl/liu-guang-yi-jing",
         "tags": [
           "農曆春節連假",
@@ -322,7 +350,7 @@
           "end": "2027-01-31"
         },
         "business_hours": "",
-        "summary": "台北 · 臺灣戲曲中心臺灣音樂館 (31天後)",
+        "summary": "台北 · 臺灣戲曲中心臺灣音樂館 (30天後)",
         "source_url": "https://wekengo.tw/event/cFwPua/xiao-yang-wei-lu-2027-tai-wan-xi-qu-zhong-xin-nian-jie-huo-d",
         "tags": [],
         "image_url": "https://event.culture.tw/userFiles/XCT/JpgFile/01/60173/AD/60173_0_0_732972.jpg"
@@ -350,7 +378,7 @@
           "end": "2027-01-31"
         },
         "business_hours": "",
-        "summary": "台北 · 圓山花博-花海廣場 (臺北市中山區玉門街1號) (31天後)",
+        "summary": "台北 · 圓山花博-花海廣場 (臺北市中山區玉門街1號) (30天後)",
         "source_url": "https://wekengo.tw/event/sWlP8j/esg-yong-xu-xing-dong-ri-yin-le-ye-can-er-shou-shi-ji-yuan-s",
         "tags": [],
         "image_url": "https://17847market.com.tw/wp-content/uploads/2026/12/4dc32b3d-c838-406e-9f10-ce24d469eac8-1024x1023.webp"
@@ -378,10 +406,38 @@
           "end": "2027-01-31"
         },
         "business_hours": "",
-        "summary": "台北 · CITYLINK松山壹號店 (31天後)",
+        "summary": "台北 · CITYLINK松山壹號店 (30天後)",
         "source_url": "https://wekengo.tw/event/4isrOl/chun-shi-ji-xi-qi-yang-yang-hao-guo-nian-citylink-song-shan",
         "tags": [],
         "image_url": "https://static.wixstatic.com/media/fea5bf_a643983aaf054b46b37243aefbfbbf10~mv2.png/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "f449de405258",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.515794,
+          25.033419
+        ]
+      },
+      "properties": {
+        "title": "南門館「尋找樟小弟」1月30日兩場次",
+        "category": "親子",
+        "categories": [
+          "親子"
+        ],
+        "venue_name": "臺博館南門館",
+        "period": {
+          "start": "2027-01-30",
+          "end": "2027-01-30"
+        },
+        "business_hours": "",
+        "summary": "台北 · 臺博館南門館 (30天後)",
+        "source_url": "https://wekengo.tw/event/RTjGeN/nan-men-guan-xun-zhao-zhang-xiao-di-jia-ri-ding-qi-huo-dong",
+        "tags": [],
+        "image_url": "https://event.culture.tw/userFiles/NTM/JpgFile/01/00012/AD/00012_0_0_594987.jpg"
       }
     },
     {
@@ -406,7 +462,7 @@
           "end": "2027-01-30"
         },
         "business_hours": "",
-        "summary": "台北 · 臺北市政大樓親子劇場 (31天後)",
+        "summary": "台北 · 臺北市政大樓親子劇場 (30天後)",
         "source_url": "https://wekengo.tw/event/pHwBkl/sheng-dong-man-acg-yin-le-ji",
         "tags": [],
         "image_url": "https://s3.resource.opentix.life/upload/program/1794364905661nXIBtgdvSO.png"
@@ -434,7 +490,7 @@
           "end": "2027-01-30"
         },
         "business_hours": "",
-        "summary": "台北 · 臺北市政大樓親子劇場 (31天後)",
+        "summary": "台北 · 臺北市政大樓親子劇場 (30天後)",
         "source_url": "https://wekengo.tw/event/AMU9s1/sheng-zhi-xiang-yan-gong-qi-jun-dong-hua-yin-le-hui",
         "tags": [],
         "image_url": "https://s3.resource.opentix.life/upload/program/1795400351812T4BcTIL2Il.jpeg"
@@ -462,10 +518,38 @@
           "end": "2027-01-30"
         },
         "business_hours": "",
-        "summary": "台北 · 台北生技園區多功能廳 (31天後)",
+        "summary": "台北 · 台北生技園區多功能廳 (30天後)",
         "source_url": "https://wekengo.tw/event/AnUDs1/di-53-jie-yamaha-er-tong-chuang-zuo-qu-quan-guo-fa-biao-hui",
         "tags": [],
         "image_url": "https://s3.resource.opentix.life/upload/program/1795761155856EC7cjHvqnc.jpeg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "12731c78030e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.428442,
+          24.995455
+        ]
+      },
+      "properties": {
+        "title": "「迎新春・奔向好年」萌寶滑步車公益賀歲盃 1/30 樹林登場",
+        "category": "親子",
+        "categories": [
+          "親子"
+        ],
+        "venue_name": "秀泰生活樹林店",
+        "period": {
+          "start": "2027-01-30",
+          "end": "2027-01-30"
+        },
+        "business_hours": "",
+        "summary": "新北 · 秀泰生活樹林店 (30天後)",
+        "source_url": "https://wekengo.tw/event/uky12Y/ying-xin-chun-ben-xiang-hao-nian-meng-bao-hua-bu-che-gong-yi",
+        "tags": [],
+        "image_url": "https://www.beclass.com/share/202612/31529616b2382267ae250547r.jpg"
       }
     },
     {
@@ -490,7 +574,7 @@
           "end": "2027-03-27"
         },
         "business_hours": "",
-        "summary": "新北 · 新北市青少年圖書館 (30天後)",
+        "summary": "新北 · 新北市青少年圖書館 (29天後)",
         "source_url": "https://wekengo.tw/event/zLVGcw/xin-bei-shi-qing-shao-nian-tu-shu-guan-2027-di-1-ji-jia-ri-p",
         "tags": [
           "農曆春節連假",
@@ -548,7 +632,7 @@
           "end": "2027-03-01"
         },
         "business_hours": "",
-        "summary": "台北 · 北投社三層崎公園、嗄嘮別公園 (28天後)",
+        "summary": "台北 · 北投社三層崎公園、嗄嘮別公園 (27天後)",
         "source_url": "https://wekengo.tw/event/My9Hny/2027-san-ceng-qi-hua-hai",
         "tags": [
           "農曆春節連假",
@@ -568,7 +652,7 @@
         ]
       },
       "properties": {
-        "title": "「捷克奇『閱』記」寒假兒童閱讀活動 1月26日至30日",
+        "title": "捷克奇「閱」記寒假兒童閱讀系列活動",
         "category": "親子",
         "categories": [
           "親子"
@@ -579,7 +663,7 @@
           "end": "2027-01-30"
         },
         "business_hours": "",
-        "summary": "新北 · 新北市立圖書館總館 (27天後)",
+        "summary": "新北 · 新北市立圖書館總館 (26天後)",
         "source_url": "https://wekengo.tw/event/bajlZn/zong-guan-jie-ke-qi-yue-ji-han-jia-er-tong-yue-du-xi-lie-huo",
         "tags": [],
         "image_url": "https://atpass.ntpclib.gov.tw/images/67dfa6d22617472492c799619b388b0f?imgKey=OzddXOTSs3GowI3whT%2Fzw%2BGgPOM6v5FzSgWdTgn2PpdesPr%2FUSJcv3hnvkvY9uA1GYdyL5UOObM%3D"
@@ -607,13 +691,69 @@
           "end": "2027-02-28"
         },
         "business_hours": "",
-        "summary": "新北 · 府中15 新北市紀錄片放映院 (25天後)",
+        "summary": "新北 · 府中15 新北市紀錄片放映院 (24天後)",
         "source_url": "https://wekengo.tw/event/gdbQHJ/ji-shu-fang-cheng-shi",
         "tags": [
           "農曆春節連假",
           "228連假"
         ],
         "image_url": "https://www.fuzhong15.ntpc.gov.tw/files/file_pool/1/0q352040046089074569/%e6%a5%b5%e9%bc%a0%e6%96%b9%e7%a8%8b%e5%bc%8f%20%286%29.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "c456f7378d9e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.525448,
+          25.020202
+        ]
+      },
+      "properties": {
+        "title": "天然造型湯圓甜點老闆 親子手作",
+        "category": "親子",
+        "categories": [
+          "親子"
+        ],
+        "venue_name": "臺北市客家文化主題公園",
+        "period": {
+          "start": "2027-01-24",
+          "end": "2027-01-24"
+        },
+        "business_hours": "",
+        "summary": "台北 · 臺北市客家文化主題公園 (24天後)",
+        "source_url": "https://wekengo.tw/event/KMc05Q/dong-ling-qin-zi-huo-dong-yi-ri-chao-ke-ai-tian-ran-zao-xing",
+        "tags": [],
+        "image_url": "https://ssl.thcp.org.tw/uploads/events/KKzrbfmWCkct03q0HYrcoJOv7NNO4l.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ded402f3988d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.441976,
+          25.088201
+        ]
+      },
+      "properties": {
+        "title": "《河岸漫遊》五股濕地生態導覽 1/24 場",
+        "category": "戶外",
+        "categories": [
+          "戶外"
+        ],
+        "venue_name": "五股濕地生態園區",
+        "period": {
+          "start": "2027-01-24",
+          "end": "2027-01-24"
+        },
+        "business_hours": "",
+        "summary": "新北 · 五股濕地生態園區 (24天後)",
+        "source_url": "https://wekengo.tw/event/KMY75Q/he-an-man-you-2027-wu-gu-shi-di-sheng-tai-yuan-qu-yi-yue-fen",
+        "tags": [],
+        "image_url": "https://www.sow.org.tw/sites/default/files/civicrm/custom/S__39329809_0--_QmFVwqeR.jpg"
       }
     },
     {
@@ -638,7 +778,7 @@
           "end": "2027-05-22"
         },
         "business_hours": "",
-        "summary": "台北 · 臺北表演藝術中心 (24天後)",
+        "summary": "台北 · 臺北表演藝術中心 (23天後)",
         "source_url": "https://wekengo.tw/event/SNWLIs/2027-bei-yi-san-bu-shi-lin-jie-qu-dao-lan",
         "tags": [
           "農曆春節連假",
@@ -698,10 +838,10 @@
           "end": "2027-02-03"
         },
         "business_hours": "",
-        "summary": "新北 · 新北市立圖書館新莊中港分館、裕民分館 (24天後)",
+        "summary": "新北 · 新北市立圖書館新莊中港分館、裕民分館 (23天後)",
         "source_url": "https://wekengo.tw/event/rufXCl/xin-zhuang-qu-116-nian-han-jia-pei-du-huo-dong",
         "tags": [],
-        "image_url": "https://atpass.ntpclib.gov.tw/images/67dfa6d22617472492c799619b388b0f?imgKey=OzddXOTSs3GowI3whT%2Fzw%2BGgPOM6v5FzxDo%2BybNIphxbdwnMOW1qn4%2F8yJYayV69w5nLgUJ%2BMVM%3D"
+        "image_url": "https://atpass.ntpclib.gov.tw/images/67dfa6d22617472492c799619b388b0f?imgKey=OzddXOTSs3GowI3whT%2Fzw%2BGgPOM6v5FzHkjBXQjk9Ib4eZXCjoVNgAqrKFQNNaZUit0fS5%2FvVeg%3D"
       }
     },
     {
@@ -726,38 +866,10 @@
           "end": "2027-01-31"
         },
         "business_hours": "",
-        "summary": "台北 · 葉晋發商號 (24天後)",
+        "summary": "台北 · 葉晋發商號 (23天後)",
         "source_url": "https://wekengo.tw/event/kbUyKT/dao-cheng-shi-guang-man-bu-xiao-shi-ji-dao-cheng-bei-xin-nia",
         "tags": [],
         "image_url": "https://static.accupass.com/eventbanner/2612160553551748541221_P520x260.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "95a3d5b5d2b3",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.501149,
-          25.259467
-        ]
-      },
-      "properties": {
-        "title": "【石門、萬里、三芝分館】捷克奇「閱」記寒假閱讀活動",
-        "category": "親子",
-        "categories": [
-          "親子"
-        ],
-        "venue_name": "石門、萬里、三芝分館",
-        "period": {
-          "start": "2027-01-23",
-          "end": "2027-01-30"
-        },
-        "business_hours": "",
-        "summary": "新北 · 石門、萬里、三芝分館 (24天後)",
-        "source_url": "https://wekengo.tw/event/Mtc5ny/shi-men-wan-li-san-zhi-fen-guan-116-nian-jie-ke-qi-yue-ji-ha",
-        "tags": [],
-        "image_url": "https://atpass.ntpclib.gov.tw/images/67dfa6d22617472492c799619b388b0f?imgKey=OzddXOTSs3GowI3whT%2Fzw%2BGgPOM6v5FzjzILryKkXPIMTLZWpdtSFREcEat7mVvpdZZ3amcNIds%3D"
       }
     },
     {
@@ -782,10 +894,38 @@
           "end": "2027-01-30"
         },
         "business_hours": "",
-        "summary": "新北 · 青少年圖書館2樓創新學習中心 (24天後)",
+        "summary": "新北 · 青少年圖書館2樓創新學習中心 (23天後)",
         "source_url": "https://wekengo.tw/event/Qq4EA4/xin-bei-shi-qing-shao-nian-tu-shu-guan-2027-nian-xin-chun-yu",
         "tags": [],
         "image_url": "https://atpass.ntpclib.gov.tw/images/67dfa6d22617472492c799619b388b0f?imgKey=OzddXOTSs3GowI3whT%2Fzw%2BGgPOM6v5FzrJgX0uiiWa8tiVLYDAPUwNvmJiAMaSwT8PRqYS29LnI%3D"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "95a3d5b5d2b3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.501149,
+          25.259467
+        ]
+      },
+      "properties": {
+        "title": "【石門、萬里、三芝分館】捷克奇「閱」記寒假閱讀活動",
+        "category": "親子",
+        "categories": [
+          "親子"
+        ],
+        "venue_name": "石門、萬里、三芝分館",
+        "period": {
+          "start": "2027-01-23",
+          "end": "2027-01-30"
+        },
+        "business_hours": "",
+        "summary": "新北 · 石門、萬里、三芝分館 (23天後)",
+        "source_url": "https://wekengo.tw/event/Mtc5ny/shi-men-wan-li-san-zhi-fen-guan-116-nian-jie-ke-qi-yue-ji-ha",
+        "tags": [],
+        "image_url": "https://atpass.ntpclib.gov.tw/images/67dfa6d22617472492c799619b388b0f?imgKey=OzddXOTSs3GowI3whT%2Fzw%2BGgPOM6v5FzjzILryKkXPIMTLZWpdtSFREcEat7mVvpdZZ3amcNIds%3D"
       }
     },
     {
@@ -810,10 +950,38 @@
           "end": "2027-01-30"
         },
         "business_hours": "",
-        "summary": "新北 · 中和區民享藝文特區 (24天後)",
+        "summary": "新北 · 中和區民享藝文特區 (23天後)",
         "source_url": "https://wekengo.tw/event/KZin5Q/zhong-he-yuan-shan-fen-guan-homelibrary-xi-lie-huo-dong-tong",
         "tags": [],
         "image_url": "https://atpass.ntpclib.gov.tw/images/67dfa6d22617472492c799619b388b0f?imgKey=OzddXOTSs3GowI3whT%2Fzw%2BGgPOM6v5Fz3Vn66mZoHa6C8OqMfKkaAn0ZlUplWHdlQATZU7VZX0s%3D"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "673fee442d32",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.541028,
+          24.982168
+        ]
+      },
+      "properties": {
+        "title": "捷克奇「閱」記 1/23音樂講座、1/25親子手作",
+        "category": "親子",
+        "categories": [
+          "親子"
+        ],
+        "venue_name": "新店分館3樓多功能教室",
+        "period": {
+          "start": "2027-01-23",
+          "end": "2027-01-25"
+        },
+        "business_hours": "",
+        "summary": "新北 · 新店分館3樓多功能教室 (23天後)",
+        "source_url": "https://wekengo.tw/event/3S6TWp/xin-dian-fen-guan-116-nian-han-jia-yue-du-huo-dong-jie-ke-qi",
+        "tags": [],
+        "image_url": "https://atpass.ntpclib.gov.tw/images/67dfa6d22617472492c799619b388b0f?imgKey=OzddXOTSs3GowI3whT%2Fzw%2BGgPOM6v5FzppZwz937dXFvIiRF3%2BRjQnbT%2BqK9QmmJUhGoKZXZSH8%3D"
       }
     },
     {
@@ -866,7 +1034,7 @@
           "end": "2027-01-24"
         },
         "business_hours": "",
-        "summary": "台北 · 臺北市政大樓親子劇場 (24天後)",
+        "summary": "台北 · 臺北市政大樓親子劇場 (23天後)",
         "source_url": "https://wekengo.tw/event/ZO1LMU/jia-mian-qi-shi-x-ka-bang-wu-xian-theliveintaiwan2027",
         "tags": [],
         "image_url": "https://imgs2.utiki.com.tw/Data/ERA/Images/UTK2401/P1HK7J4R.JPG"
@@ -894,10 +1062,38 @@
           "end": "2027-01-24"
         },
         "business_hours": "",
-        "summary": "台北 · 台北市中正區八德路一段43巷 (24天後)",
+        "summary": "台北 · 台北市中正區八德路一段43巷 (23天後)",
         "source_url": "https://wekengo.tw/event/JP5yaE/xi-le-yang-yang-guo-xin-nian-ba-de-xin-chun-shi-ji",
         "tags": [],
         "image_url": "https://17847market.com.tw/wp-content/uploads/2026/12/20271月八德路新年-1024x512.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ae77b241e9ee",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.525448,
+          25.020202
+        ]
+      },
+      "properties": {
+        "title": "2027臺北客家春之慶典 戲曲文化體驗工作坊 1/23 兩場",
+        "category": "親子",
+        "categories": [
+          "親子"
+        ],
+        "venue_name": "臺北市客家文化主題公園",
+        "period": {
+          "start": "2027-01-23",
+          "end": "2027-01-23"
+        },
+        "business_hours": "",
+        "summary": "台北 · 臺北市客家文化主題公園 (23天後)",
+        "source_url": "https://wekengo.tw/event/aNqltN/2027-tai-bei-ke-jia-chun-zhi-qing-dian-ke-jia-xin-chun-zhi-x",
+        "tags": [],
+        "image_url": "https://ssl.thcp.org.tw/uploads/events/pmTOfHQCmuk1hEoMdoOT90YiL7ZK3J.jpg"
       }
     },
     {
@@ -922,7 +1118,7 @@
           "end": "2027-01-23"
         },
         "business_hours": "",
-        "summary": "台北 · 大安森林公園 (24天後)",
+        "summary": "台北 · 大安森林公園 (23天後)",
         "source_url": "https://wekengo.tw/event/EQqehx/wo-de-kun-chong-tong-xue-hui-qin-zi-ti-yan-ying-yin-shen-da",
         "tags": [],
         "image_url": "https://www.beclass.com/share/202612/305283e6ab77dbc0f44b1004r.jpg"
@@ -950,7 +1146,7 @@
           "end": "2027-01-23"
         },
         "business_hours": "",
-        "summary": "台北 · 河岸留言西門紅樓展演館 (24天後)",
+        "summary": "台北 · 河岸留言西門紅樓展演館 (23天後)",
         "source_url": "https://wekengo.tw/event/Qq7uA4/havananights-ha-wa-na-zhi-ye",
         "tags": [],
         "image_url": "https://assets.kktix.io/upload_images/599943/7490870887da5d99_medium.jpg"
@@ -978,38 +1174,10 @@
           "end": "2027-01-23"
         },
         "business_hours": "",
-        "summary": "台北 · 臺北市信義區永春陂生態濕地公園 (24天後)",
+        "summary": "台北 · 臺北市信義區永春陂生態濕地公園 (23天後)",
         "source_url": "https://wekengo.tw/event/lfkNiG/chuan-lian-sheng-tai-lang-dao-de-tiao-dao-2027-yong-chun-bei",
         "tags": [],
         "image_url": "https://www.sow.org.tw/sites/sow/files/u39586/02.png"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "d08f7d054721",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.660075,
-          24.991555
-        ]
-      },
-      "properties": {
-        "title": "捷克閱讀小旅行：認識布拉格＋紙偶手作",
-        "category": "親子",
-        "categories": [
-          "親子"
-        ],
-        "venue_name": "新北市立圖書館石碇分館",
-        "period": {
-          "start": "2027-01-23",
-          "end": "2027-01-23"
-        },
-        "business_hours": "",
-        "summary": "新北 · 新北市立圖書館石碇分館 (24天後)",
-        "source_url": "https://wekengo.tw/event/80aER0/shi-ding-fen-guan-shen-keng-fen-guan-ahoj-jie-ke-yue-du-xiao",
-        "tags": [],
-        "image_url": "https://atpass.ntpclib.gov.tw/images/67dfa6d22617472492c799619b388b0f?imgKey=OzddXOTSs3GowI3whT%2Fzw%2BGgPOM6v5FziS2ddKLJEPCTS4W%2FTj4JK826V93yIIvxjsmpWjsTlis%3D"
       }
     },
     {
@@ -1034,10 +1202,38 @@
           "end": "2027-01-23"
         },
         "business_hours": "",
-        "summary": "新北 · 遠百板橋中山店 (24天後)",
+        "summary": "新北 · 遠百板橋中山店 (23天後)",
         "source_url": "https://wekengo.tw/event/xj5koC/yuan-bai-ban-qiao-zhong-shan-dian-yang-lai-le-bao-bao-pa-pa",
         "tags": [],
         "image_url": "https://www.beclass.com/share/202607/305275d6a44a8eeb23150240r.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "d08f7d054721",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.660075,
+          24.991555
+        ]
+      },
+      "properties": {
+        "title": "捷克閱讀小旅行：認識布拉格＋紙偶手作",
+        "category": "親子",
+        "categories": [
+          "親子"
+        ],
+        "venue_name": "新北市立圖書館石碇分館",
+        "period": {
+          "start": "2027-01-23",
+          "end": "2027-01-23"
+        },
+        "business_hours": "",
+        "summary": "新北 · 新北市立圖書館石碇分館 (23天後)",
+        "source_url": "https://wekengo.tw/event/80aER0/shi-ding-fen-guan-shen-keng-fen-guan-ahoj-jie-ke-yue-du-xiao",
+        "tags": [],
+        "image_url": "https://atpass.ntpclib.gov.tw/images/67dfa6d22617472492c799619b388b0f?imgKey=OzddXOTSs3GowI3whT%2Fzw%2BGgPOM6v5FziS2ddKLJEPCTS4W%2FTj4JK826V93yIIvxjsmpWjsTlis%3D"
       }
     },
     {
@@ -1062,7 +1258,7 @@
           "end": "2027-01-23"
         },
         "business_hours": "",
-        "summary": "新北 · 輕軌濱海沙崙站 (24天後)",
+        "summary": "新北 · 輕軌濱海沙崙站 (23天後)",
         "source_url": "https://wekengo.tw/event/ycjvr3/dan-shui-he-liu-yu-tie-ma-zou-du-2027-tie-ma-zou-du-dan-jian",
         "tags": [],
         "image_url": "https://www.sow.org.tw/sites/default/files/civicrm/custom/image002_EUk2Bx8o.jpg"
@@ -1117,10 +1313,100 @@
           "end": "2027-01-27"
         },
         "business_hours": "",
-        "summary": "新北 · 青少年圖書館2樓創新學習中心 (23天後)",
+        "summary": "新北 · 青少年圖書館2樓創新學習中心 (22天後)",
         "source_url": "https://wekengo.tw/event/Qq4YA4/xin-bei-shi-qing-shao-nian-tu-shu-guan-116-nian-han-jia-yue",
         "tags": [],
         "image_url": "https://atpass.ntpclib.gov.tw/images/67dfa6d22617472492c799619b388b0f?imgKey=OzddXOTSs3GowI3whT%2Fzw%2BGgPOM6v5Fzb1N74nM6do7e%2Fp8mBzljJiybT%2FF936AUToFbifNTwC0%3D"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "21894573aa65",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.560905,
+          25.044086
+        ]
+      },
+      "properties": {
+        "title": "黑金派對 2027 羅馬浴場 1/22-1/24 松菸登場",
+        "category": "市集",
+        "categories": [
+          "市集"
+        ],
+        "venue_name": "松山文創園區二號倉庫",
+        "period": {
+          "start": "2027-01-22",
+          "end": "2027-01-24"
+        },
+        "business_hours": "",
+        "summary": "台北 · 松山文創園區二號倉庫 (22天後)",
+        "source_url": "https://wekengo.tw/event/KMha5Q/hei-jin-pai-dui-2027-luo-ma-yu-chang-quan-tai-zui-da-qiao-ke",
+        "tags": [],
+        "image_url": "https://static.accupass.com/eventbanner/2612170246171127020950_P520x260.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "5623f109e44b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.538388,
+          25.029158
+        ]
+      },
+      "properties": {
+        "title": "2027寒假閱讀節：閱讀捷力大挑戰",
+        "category": "親子",
+        "categories": [
+          "節慶",
+          "親子"
+        ],
+        "venue_name": "臺北市立圖書館",
+        "period": {
+          "start": "2027-01-21",
+          "end": "2027-02-28"
+        },
+        "business_hours": "",
+        "summary": "台北 · 臺北市立圖書館 (21天後)",
+        "source_url": "https://wekengo.tw/event/sWEj8j/2027-han-jia-yue-du-jie-bei-shi-tu-yao-nin-yi-qi-yue-du-jie",
+        "tags": [
+          "農曆春節連假",
+          "228連假"
+        ],
+        "image_url": "https://www-ws.gov.taipei/001/Upload/430/relpic/10162/9762874/539c3c25-0151-426d-8627-3602a9f7844f.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "70a0afcdb6d8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.514722,
+          25.096944
+        ]
+      },
+      "properties": {
+        "title": "魔幻新樂園：恐龍加大型魔術的親子秀",
+        "category": "親子",
+        "categories": [
+          "親子"
+        ],
+        "venue_name": "臺北市立兒童新樂園 樹蛙表演場",
+        "period": {
+          "start": "2027-01-21",
+          "end": "2027-02-10"
+        },
+        "business_hours": "",
+        "summary": "台北 · 臺北市立兒童新樂園 樹蛙表演場 (21天後)",
+        "source_url": "https://wekengo.tw/event/kZzMKT/mo-huan-xin-le-yuan-kong-long-jia-da-xing-mo-shu-de-qin-zi-x",
+        "tags": [
+          "農曆春節連假"
+        ],
+        "image_url": "https://static.wixstatic.com/media/f5fd2b_f80466d9e87148888a40a7d9c66546d2~mv2.jpg"
       }
     },
     {
@@ -1172,7 +1458,7 @@
           "end": "2027-02-21"
         },
         "business_hours": "",
-        "summary": "新北 · 府中15 新北市紀錄片放映院 (18天後)",
+        "summary": "新北 · 府中15 新北市紀錄片放映院 (17天後)",
         "source_url": "https://wekengo.tw/event/ycIqr3/ai-ji-la-li-sai",
         "tags": [
           "農曆春節連假"
@@ -1182,30 +1468,58 @@
     },
     {
       "type": "Feature",
-      "id": "4dfa39171d96",
+      "id": "e759384f5610",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          121.534755,
-          24.967087
+          121.515794,
+          25.033419
         ]
       },
       "properties": {
-        "title": "小小消防兒童職人體驗－大新店消防救援小英雄",
+        "title": "「weekend的移動博物館」田園藝術家小瓢 1月17日兩場",
         "category": "親子",
         "categories": [
           "親子"
         ],
-        "venue_name": "大新店泳池親子俱樂部",
+        "venue_name": "國立臺灣博物館 臺博館南門館",
         "period": {
           "start": "2027-01-17",
           "end": "2027-01-17"
         },
         "business_hours": "",
-        "summary": "新北 · 大新店泳池親子俱樂部 (18天後)",
-        "source_url": "https://wekengo.tw/event/E5Eihx/xiao-xiao-xiao-fang-er-tong-zhi-ren-ti-yan-da-xin-dian-xiao",
+        "summary": "台北 · 國立臺灣博物館 臺博館南門館 (17天後)",
+        "source_url": "https://wekengo.tw/event/LXNEpH/weekend-de-yi-dong-bo-wu-guan-tian-yuan-yi-shu-jia-xiao-piao",
         "tags": [],
-        "image_url": "https://www.beclass.com/share/202404/284d81e661b77d972c440253r.jpg"
+        "image_url": "https://event.culture.tw/userFiles/NTM/JpgFile/01/20070/20070.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "c200389aeabd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.477552,
+          25.136984
+        ]
+      },
+      "properties": {
+        "title": "行天宮北投分宮 名家揮毫迎新春",
+        "category": "節慶",
+        "categories": [
+          "節慶"
+        ],
+        "venue_name": "行天宮北投分宮",
+        "period": {
+          "start": "2027-01-17",
+          "end": "2027-01-17"
+        },
+        "business_hours": "",
+        "summary": "台北 · 行天宮北投分宮 (17天後)",
+        "source_url": "https://wekengo.tw/event/UViOLW/xing-tian-gong-bei-tou-fen-gong-ming-jia-hui-hao-ying-xin-ch",
+        "tags": [],
+        "image_url": "https://www.ht.org.tw/Upload/news_202612010830571.png"
       }
     },
     {
@@ -1230,10 +1544,66 @@
           "end": "2027-01-17"
         },
         "business_hours": "",
-        "summary": "新北 · 無印良品裕隆城門市 (18天後)",
+        "summary": "新北 · 無印良品裕隆城門市 (17天後)",
         "source_url": "https://wekengo.tw/event/qrHl31/openmuji-nuan-xin-xiao-qin-mu-chui-shou-zuo-ti-yan-wu-yin-li",
         "tags": [],
         "image_url": "https://assets.kktix.io/upload_images/599278/c95b3b060337bcf6_medium.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "4dfa39171d96",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.534755,
+          24.967087
+        ]
+      },
+      "properties": {
+        "title": "小小消防兒童職人體驗－大新店消防救援小英雄",
+        "category": "親子",
+        "categories": [
+          "親子"
+        ],
+        "venue_name": "大新店泳池親子俱樂部",
+        "period": {
+          "start": "2027-01-17",
+          "end": "2027-01-17"
+        },
+        "business_hours": "",
+        "summary": "新北 · 大新店泳池親子俱樂部 (17天後)",
+        "source_url": "https://wekengo.tw/event/E5Eihx/xiao-xiao-xiao-fang-er-tong-zhi-ren-ti-yan-da-xin-dian-xiao",
+        "tags": [],
+        "image_url": "https://www.beclass.com/share/202404/284d81e661b77d972c440253r.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "5f872102184a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.401816,
+          24.905041
+        ]
+      },
+      "properties": {
+        "title": "三峽行修宮 名家揮毫迎新春",
+        "category": "節慶",
+        "categories": [
+          "節慶"
+        ],
+        "venue_name": "行修宮",
+        "period": {
+          "start": "2027-01-17",
+          "end": "2027-01-17"
+        },
+        "business_hours": "",
+        "summary": "新北 · 行修宮 (17天後)",
+        "source_url": "https://wekengo.tw/event/baGzZn/san-xia-xing-xiu-gong-ming-jia-hui-hao-ying-xin-chun",
+        "tags": [],
+        "image_url": "https://www.ht.org.tw/Upload/news_202612010830571.png"
       }
     },
     {
@@ -1258,13 +1628,41 @@
           "end": "2027-02-28"
         },
         "business_hours": "",
-        "summary": "新北 · 三峽老街 (17天後)",
+        "summary": "新北 · 三峽老街 (16天後)",
         "source_url": "https://wekengo.tw/event/A31As1/di-di-shi-ji-san-xia-lao-jie-shi-nei-shi-ji",
         "tags": [
           "農曆春節連假",
           "228連假"
         ],
         "image_url": "https://17847market.com.tw/wp-content/uploads/2026/12/h88gwkTCNbrz-迪迪市集_500x500宣傳圖.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "00b3a21297a3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.51118,
+          25.031433
+        ]
+      },
+      "properties": {
+        "title": "《紋獸泉湧》實境解謎 1/16起史博館5天10場",
+        "category": "親子",
+        "categories": [
+          "親子"
+        ],
+        "venue_name": "國立歷史博物館",
+        "period": {
+          "start": "2027-01-16",
+          "end": "2027-01-30"
+        },
+        "business_hours": "",
+        "summary": "台北 · 國立歷史博物館 (16天後)",
+        "source_url": "https://wekengo.tw/event/Y5CDET/wen-shou-quan-yong-shi-jing-jie-mi-you-xi",
+        "tags": [],
+        "image_url": "https://event.culture.tw/userFiles/NMH/JpgFile/01/60082/AD/60082_0_0_656101.jpg"
       }
     },
     {
@@ -1298,6 +1696,34 @@
     },
     {
       "type": "Feature",
+      "id": "cf91420efb01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.524369,
+          25.085124
+        ]
+      },
+      "properties": {
+        "title": "《恐龍復活了！》音樂劇 台北場",
+        "category": "親子",
+        "categories": [
+          "親子"
+        ],
+        "venue_name": "臺北表演藝術中心大劇院",
+        "period": {
+          "start": "2027-01-16",
+          "end": "2027-01-17"
+        },
+        "business_hours": "",
+        "summary": "台北 · 臺北表演藝術中心大劇院 (16天後)",
+        "source_url": "https://wekengo.tw/event/67hygx/am-chuang-yi-2027musicaltaru-kong-long-fu-huo-le-yin-le-ju",
+        "tags": [],
+        "image_url": "https://imgs2.utiki.com.tw/Data/TIXFUN/Images/UTK2401/Q02B163P_V.JPG"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "17d99865d982",
       "geometry": {
         "type": "Point",
@@ -1318,7 +1744,7 @@
           "end": "2027-01-17"
         },
         "business_hours": "",
-        "summary": "台北 · 臺北市政大樓親子劇場 (17天後)",
+        "summary": "台北 · 臺北市政大樓親子劇場 (16天後)",
         "source_url": "https://wekengo.tw/event/KHxq5Q/mi-te-dong-wu-le-yuan-x-dong-wu-jing-tan-da-ke-bi-da-ke-bi-c",
         "tags": [],
         "image_url": "https://s3.resource.opentix.life/upload/program/1788429252304UaytUHE7j9.png"
@@ -1346,7 +1772,7 @@
           "end": "2027-01-17"
         },
         "business_hours": "",
-        "summary": "台北 · CÉ LA VI TAIPEI (17天後)",
+        "summary": "台北 · CÉ LA VI TAIPEI (16天後)",
         "source_url": "https://wekengo.tw/event/96V6Fq/tapang-da-bang-anewbeginningtribelink-yuan-min-dang-dai-pai",
         "tags": [],
         "image_url": "https://static.accupass.com/eventbanner/2611301147161971042103_P520x260.jpg"
@@ -1374,7 +1800,7 @@
           "end": "2027-01-17"
         },
         "business_hours": "",
-        "summary": "台北 · 四四南村中央廣場（台北市信義區松勤街50號） (17天後)",
+        "summary": "台北 · 四四南村中央廣場（台北市信義區松勤街50號） (16天後)",
         "source_url": "https://wekengo.tw/event/owVxlr/cun-li-ying-xin-chun-si-si-nan-cun",
         "tags": [],
         "image_url": "https://17847market.com.tw/wp-content/uploads/2026/12/2027四四南村1月-1024x512.jpg"
@@ -1402,7 +1828,7 @@
           "end": "2027-01-16"
         },
         "business_hours": "",
-        "summary": "台北 · 齊東繪本之森 (17天後)",
+        "summary": "台北 · 齊東繪本之森 (16天後)",
         "source_url": "https://wekengo.tw/event/qrjW31/2026-qi-dong-hui-ben-zhi-sen-huan-ying-da-xiao-peng-you-yi-q",
         "tags": [],
         "image_url": "https://static.accupass.com/eventbanner/2612080220132486858950_P520x260.jpg"
@@ -1430,10 +1856,38 @@
           "end": "2027-01-16"
         },
         "business_hours": "",
-        "summary": "台北 · 台北生技園區多功能廳 (17天後)",
+        "summary": "台北 · 台北生技園區多功能廳 (16天後)",
         "source_url": "https://wekengo.tw/event/lBBmiG/gei-hai-zi-men-de-shi-nei-le-mu-yun-you-yang",
         "tags": [],
         "image_url": "https://s3.resource.opentix.life/upload/program/17939552023403GFyExuCJn.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "5e641e7261ca",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.525361,
+          25.020244
+        ]
+      },
+      "properties": {
+        "title": "《迦勒底出動！異聞空間潛入調查》FGO only 2027/1/16 台北",
+        "category": "市集",
+        "categories": [
+          "市集"
+        ],
+        "venue_name": "台北市客家文化中心 5F",
+        "period": {
+          "start": "2027-01-16",
+          "end": "2027-01-16"
+        },
+        "business_hours": "",
+        "summary": "台北 · 台北市客家文化中心 5F (16天後)",
+        "source_url": "https://wekengo.tw/event/hAmXBv/jia-lei-di-chu-dong-yi-wen-kong-jian-qian-ru-diao-cha-fgoonl",
+        "tags": [],
+        "image_url": "https://www.doujin.com.tw/uploads/events/09/52/0952f3ea736b1fbdb83bc4d48d15aa08_raw.jpg"
       }
     },
     {
@@ -1447,21 +1901,49 @@
         ]
       },
       "properties": {
-        "title": "Open Wings 賞鷹趣 1月16日 北投忠義小徑",
+        "title": "Open Wings 賞鷹趣 1月16日",
         "category": "戶外",
         "categories": [
           "戶外"
         ],
-        "venue_name": "台北北投忠義小徑",
+        "venue_name": "捷運忠義站二號出口",
         "period": {
           "start": "2027-01-16",
           "end": "2027-01-16"
         },
         "business_hours": "",
-        "summary": "台北 · 台北北投忠義小徑 (17天後)",
+        "summary": "台北 · 捷運忠義站二號出口 (16天後)",
         "source_url": "https://wekengo.tw/event/ru84Cl/openwings-shang-ying-qu-1-yue-16-ri-tai-bei-bei-tou-zhong-yi",
         "tags": [],
         "image_url": "https://raptor.org.tw/sites/default/files/civicrm/custom/網站活動縮圖_的複本_32_0Py8wWRA.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "911d62c955e5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.533502,
+          25.062753
+        ]
+      },
+      "properties": {
+        "title": "行天宮台北本宮 名家揮毫迎新春",
+        "category": "節慶",
+        "categories": [
+          "節慶"
+        ],
+        "venue_name": "行天宮台北本宮",
+        "period": {
+          "start": "2027-01-16",
+          "end": "2027-01-16"
+        },
+        "business_hours": "",
+        "summary": "台北 · 行天宮台北本宮 (16天後)",
+        "source_url": "https://wekengo.tw/event/cpJXua/xing-tian-gong-tai-bei-ben-gong-ming-jia-hui-hao-ying-xin-ch",
+        "tags": [],
+        "image_url": "https://www.ht.org.tw/Upload/news_202612010830571.png"
       }
     },
     {
@@ -1486,7 +1968,7 @@
           "end": "2027-01-16"
         },
         "business_hours": "",
-        "summary": "新北 · 中和員山分館 (17天後)",
+        "summary": "新北 · 中和員山分館 (16天後)",
         "source_url": "https://wekengo.tw/event/S2V2Is/zhong-he-yuan-shan-fen-guan-dong-shou-zuo-mian-bao",
         "tags": [],
         "image_url": "https://atpass.ntpclib.gov.tw/images/67dfa6d22617472492c799619b388b0f?imgKey=OzddXOTSs3GowI3whT%2Fzw%2BGgPOM6v5FzxtN2qCx1UgpghxDgZ0%2Bu%2BwgjdGtaP%2FVEMj5NKWnKRZ4%3D"
@@ -1514,7 +1996,7 @@
           "end": "2027-01-16"
         },
         "business_hours": "",
-        "summary": "新北 · 中和員山分館 (17天後)",
+        "summary": "新北 · 中和員山分館 (16天後)",
         "source_url": "https://wekengo.tw/event/LVxXpH/zhong-he-yuan-shan-fen-guan-dian-xin-du-shu-hui",
         "tags": [],
         "image_url": "https://atpass.ntpclib.gov.tw/images/67dfa6d22617472492c799619b388b0f?imgKey=OzddXOTSs3GowI3whT%2Fzw%2BGgPOM6v5Fz9xEz%2FmWZ5ncNT8OUCBDsLmsKFNEEo4bRm%2FVqe4REbbQ%3D"
@@ -1542,7 +2024,7 @@
           "end": "2027-01-16"
         },
         "business_hours": "",
-        "summary": "新北 · 中和員山分館 (17天後)",
+        "summary": "新北 · 中和員山分館 (16天後)",
         "source_url": "https://wekengo.tw/event/LVh4pH/zhong-he-yuan-shan-fen-guan-he-xie-fen-cai-gei-xin-nian-de-d",
         "tags": [],
         "image_url": "https://atpass.ntpclib.gov.tw/images/67dfa6d22617472492c799619b388b0f?imgKey=OzddXOTSs3GowI3whT%2Fzw%2BGgPOM6v5FzizZQXsrISYgoaE%2FiihfbbaM5T9Z9MhsUBoExc3qAQEA%3D"
@@ -1570,7 +2052,7 @@
           "end": "2027-01-24"
         },
         "business_hours": "",
-        "summary": "台北 · 花卉試驗中心 (16天後)",
+        "summary": "台北 · 花卉試驗中心 (15天後)",
         "source_url": "https://wekengo.tw/event/5nDGQZ/2027-tai-bei-cha-hua-zhan",
         "tags": [],
         "image_url": "https://www.flowersfestival.taipei/assets/upload/meta/29e37bc0ef487b2ed8ce6f1ab0c9927e.jpg"
@@ -1600,6 +2082,33 @@
         "business_hours": "10:00–18:00",
         "summary": "年貨一條街、開運年菜、年節伴手禮、即食料理、海鮮與春茗茶席等主題館，由上聯國際展覽與中華民國對外貿易發展協會主辦。",
         "source_url": "https://souvenir-fair.top-link.com.tw",
+        "tags": []
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "023befec2e3d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5660419,
+          25.0353195
+        ]
+      },
+      "properties": {
+        "title": "《女神異聞錄》系列 30 週年台北快閃店（ATT 4 FUN）",
+        "category": "anime",
+        "categories": [
+          "anime"
+        ],
+        "venue_name": "ATT 4 FUN 1F 戶外玻璃屋（台北市信義區松壽路12號）",
+        "period": {
+          "start": "2027-01-13",
+          "end": "2027-01-31"
+        },
+        "business_hours": "平日 11:00–22:00；假日前一天 11:00–23:00（首日 1/13 12:00 開放）",
+        "summary": "《女神異聞錄》系列 30 週年快閃店，販售以東急 PLAZA 原宿「HARAKADO」露台為靈感、「屋頂」主題的新繪插圖周邊（隨機徽章、透明相片卡、壓克力立牌、鑰匙圈、托特包、LOGO 帽 T 等），並設歷代角色立牌布置。單筆購買指定商品每滿 NT$770 贈原創寫真卡 1 張（全 8 款，不可挑款，送完為止）；新繪周邊 1/20 10:00 起於 Anique Shop 台灣官方商城開賣。",
+        "source_url": "https://anique.jp/news/prtimes-402/",
         "tags": []
       }
     },
@@ -1655,7 +2164,7 @@
           "end": "2027-02-14"
         },
         "business_hours": "",
-        "summary": "新北 · 府中15 新北市紀錄片放映院 (11天後)",
+        "summary": "新北 · 府中15 新北市紀錄片放映院 (10天後)",
         "source_url": "https://wekengo.tw/event/hAfyBv/ying-zi-guai-shou-da-zuo-zhan",
         "tags": [
           "下週末",
@@ -1686,7 +2195,7 @@
           "end": "2027-01-17"
         },
         "business_hours": "",
-        "summary": "新北 · 新北市泰山巖 (11天後)",
+        "summary": "新北 · 新北市泰山巖 (10天後)",
         "source_url": "https://wekengo.tw/event/baDaZn/116-nian-tai-shan-qu-ding-wei-san-yang-kai-tai-ying-xin-chun",
         "tags": [
           "下週末"
@@ -1716,7 +2225,7 @@
           "end": "2027-01-10"
         },
         "business_hours": "",
-        "summary": "台北 · 無印良品LaLaport南港門市 (11天後)",
+        "summary": "台北 · 無印良品LaLaport南港門市 (10天後)",
         "source_url": "https://wekengo.tw/event/aP9ntN/openmuji-nuan-xin-xiao-qin-mu-chui-shou-zuo-ti-yan-wu-yin-li",
         "tags": [
           "下週末"
@@ -1746,7 +2255,7 @@
           "end": "2027-01-10"
         },
         "business_hours": "",
-        "summary": "新北 · 新北市蘆洲區微風運河廣場 (11天後)",
+        "summary": "新北 · 新北市蘆洲區微風運河廣場 (10天後)",
         "source_url": "https://wekengo.tw/event/H7OtVt/2027-ka-bo-huan-le-pao-pao-pai-dui-xin-bei-chang",
         "tags": [
           "下週末"
@@ -1776,7 +2285,7 @@
           "end": "2027-03-20"
         },
         "business_hours": "",
-        "summary": "台北 · 文山劇場 (10天後)",
+        "summary": "台北 · 文山劇場 (9天後)",
         "source_url": "https://wekengo.tw/event/U6gpLW/wen-shan-ju-chang-2027-nian-qin-zi-wan-yi-huo-dong-xi-lie",
         "tags": [
           "下週末",
@@ -1809,7 +2318,7 @@
           "end": "2027-02-21"
         },
         "business_hours": "",
-        "summary": "新北 · 淡海輕軌紅樹林站 (10天後)",
+        "summary": "新北 · 淡海輕軌紅樹林站 (9天後)",
         "source_url": "https://wekengo.tw/event/lwnkiG/open-dan-hai-ji-chang-zou-jin-qing-gui-de-mi-mi-ji-di-12-yue",
         "tags": [
           "下週末",
@@ -1900,7 +2409,7 @@
           "end": "2027-01-10"
         },
         "business_hours": "",
-        "summary": "台北 · 臺北表演藝術中心大劇院 (10天後)",
+        "summary": "台北 · 臺北表演藝術中心大劇院 (9天後)",
         "source_url": "https://wekengo.tw/event/kVoXKT/2027-nian-chun-ji-qiao-hu-da-xing-wu-tai-ju-xun-zhao-meng-na",
         "tags": [
           "下週末"
@@ -1930,42 +2439,12 @@
           "end": "2027-01-10"
         },
         "business_hours": "",
-        "summary": "台北 · Red Space (10天後)",
+        "summary": "台北 · Red Space (9天後)",
         "source_url": "https://wekengo.tw/event/4iLdOl/glowerataipeimixatompresentssecretglowcyberpunkedition",
         "tags": [
           "下週末"
         ],
         "image_url": "https://assets.kktix.io/upload_images/600147/3532c27195145c1e_medium.png"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "a6ad05af4d94",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.529404,
-          25.044147
-        ]
-      },
-      "properties": {
-        "title": "2027濕地日坔市集 1/9–1/10 華山登場",
-        "category": "市集",
-        "categories": [
-          "市集"
-        ],
-        "venue_name": "華山1914文化創意產業園區 華山劇場 / 忠孝三角",
-        "period": {
-          "start": "2027-01-09",
-          "end": "2027-01-10"
-        },
-        "business_hours": "",
-        "summary": "台北 · 華山1914文化創意產業園區 華山劇場 / 忠孝三角 (10天後)",
-        "source_url": "https://wekengo.tw/event/i9qUDf/2027-shi-di-ri-di-shi-ji-yi-fang-shui-tu-wan-zhong-sheng-huo",
-        "tags": [
-          "下週末"
-        ],
-        "image_url": "https://files.huashan1914.com/今年臺灣濕地日，我們以「坔ㄉㄧˋ」為名，將濕地化為一場充滿自然風味的生活市集。.png"
       }
     },
     {
@@ -1990,7 +2469,7 @@
           "end": "2027-01-10"
         },
         "business_hours": "",
-        "summary": "台北 · 台北流行音樂中心文化館前三角廣場 (10天後)",
+        "summary": "台北 · 台北流行音樂中心文化館前三角廣場 (9天後)",
         "source_url": "https://wekengo.tw/event/ZOxXMU/feng-he-gong-shi-zui-xin-zhuan-an-ma-ma-shi-ji-san-jiao-gong",
         "tags": [
           "下週末"
@@ -2000,32 +2479,32 @@
     },
     {
       "type": "Feature",
-      "id": "93efa48cbad4",
+      "id": "a6ad05af4d94",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          121.562175,
-          25.031592
+          121.529404,
+          25.044147
         ]
       },
       "properties": {
-        "title": "2027四四南村x新動市集 羊來南村福運到",
+        "title": "2027濕地日「坔市集」1月9日至10日台北華山登場",
         "category": "市集",
         "categories": [
           "市集"
         ],
-        "venue_name": "臺北市信義區松勤街50號(四四南村-中央廣場)",
+        "venue_name": "台北華山",
         "period": {
           "start": "2027-01-09",
           "end": "2027-01-10"
         },
         "business_hours": "",
-        "summary": "台北 · 臺北市信義區松勤街50號(四四南村-中央廣場) (10天後)",
-        "source_url": "https://wekengo.tw/event/8qwMR0/2027-si-si-nan-cun-x-xin-dong-shi-ji-yang-lai-nan-cun-fu-yun",
+        "summary": "台北 · 台北華山 (9天後)",
+        "source_url": "https://wekengo.tw/event/i9qUDf/2027-shi-di-ri-di-shi-ji-yi-fang-shui-tu-wan-zhong-sheng-huo",
         "tags": [
           "下週末"
         ],
-        "image_url": "https://17847market.com.tw/wp-content/uploads/2026/11/1794883546066-761010792-1024x213.webp"
+        "image_url": "https://www.taiwan.nps.gov.tw/upload/cmImage/2026-12-22/d82e74c0-d0e4-4c04-9bcd-c124f18c19a0/%E5%85%A7%E6%94%BF%E9%83%A8%E5%9C%8B%E5%AE%B6%E5%85%AC%E5%9C%92%E7%BD%B2.jpeg"
       }
     },
     {
@@ -2050,12 +2529,42 @@
           "end": "2027-01-10"
         },
         "business_hours": "",
-        "summary": "台北 · 臺北流行音樂中心文化館 (10天後)",
+        "summary": "台北 · 臺北流行音樂中心文化館 (9天後)",
         "source_url": "https://wekengo.tw/event/4ogoOl/ka-ma-zou-zou-ma-ma-shi-ji-guan-wai-shi-ji-qu",
         "tags": [
           "下週末"
         ],
         "image_url": "https://17847market.com.tw/wp-content/uploads/2026/11/910416608_122220763352863156_2987180520365234357_n-e1795869054630.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "93efa48cbad4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.562175,
+          25.031592
+        ]
+      },
+      "properties": {
+        "title": "2027四四南村x新動市集 羊來南村福運到",
+        "category": "市集",
+        "categories": [
+          "市集"
+        ],
+        "venue_name": "臺北市信義區松勤街50號(四四南村-中央廣場)",
+        "period": {
+          "start": "2027-01-09",
+          "end": "2027-01-10"
+        },
+        "business_hours": "",
+        "summary": "台北 · 臺北市信義區松勤街50號(四四南村-中央廣場) (9天後)",
+        "source_url": "https://wekengo.tw/event/8qwMR0/2027-si-si-nan-cun-x-xin-dong-shi-ji-yang-lai-nan-cun-fu-yun",
+        "tags": [
+          "下週末"
+        ],
+        "image_url": "https://17847market.com.tw/wp-content/uploads/2026/11/1794883546066-761010792-1024x213.webp"
       }
     },
     {
@@ -2080,7 +2589,7 @@
           "end": "2027-01-10"
         },
         "business_hours": "",
-        "summary": "台北 · 南港瓶蓋工廠台北製造所 (10天後)",
+        "summary": "台北 · 南港瓶蓋工廠台北製造所 (9天後)",
         "source_url": "https://wekengo.tw/event/kZiVKT/ming-yun-qing-bao-ju-fia-quan-tai-zui-da-suan-ming-shi-ji",
         "tags": [
           "下週末"
@@ -2110,12 +2619,42 @@
           "end": "2027-01-10"
         },
         "business_hours": "",
-        "summary": "新北 · 劉戀藝文空間 (10天後)",
+        "summary": "新北 · 劉戀藝文空間 (9天後)",
         "source_url": "https://wekengo.tw/event/8MNVR0/di-qiu-ren-yu-jian-xiao-wang-zi",
         "tags": [
           "下週末"
         ],
         "image_url": "https://s3.resource.opentix.life/upload/program/17888584711975HK3sCMHnS.jpeg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "8f53022a6b7c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.515119,
+          25.042787
+        ]
+      },
+      "properties": {
+        "title": "你所不知的臺博秘密",
+        "category": "親子",
+        "categories": [
+          "親子"
+        ],
+        "venue_name": "國立臺灣博物館 臺博館本館",
+        "period": {
+          "start": "2027-01-09",
+          "end": "2027-01-09"
+        },
+        "business_hours": "",
+        "summary": "台北 · 國立臺灣博物館 臺博館本館 (9天後)",
+        "source_url": "https://wekengo.tw/event/tDB1yJ/ni-suo-bu-zhi-de-tai-bo-mi-mi",
+        "tags": [
+          "下週末"
+        ],
+        "image_url": "https://event.culture.tw/userFiles/NTM/JpgFile/01/50023/50023.jpg"
       }
     },
     {
@@ -2140,7 +2679,7 @@
           "end": "2027-01-09"
         },
         "business_hours": "",
-        "summary": "台北 · 木柵社宅 (10天後)",
+        "summary": "台北 · 木柵社宅 (9天後)",
         "source_url": "https://wekengo.tw/event/96bHFq/2027-wen-shan-ji-yi-ba-shi-ji-yan-tu-cheng-xi",
         "tags": [
           "下週末"
@@ -2170,7 +2709,7 @@
           "end": "2027-01-09"
         },
         "business_hours": "",
-        "summary": "台北 · 國家鐵道博物館北二門服務中心 (10天後)",
+        "summary": "台北 · 國家鐵道博物館北二門服務中心 (9天後)",
         "source_url": "https://wekengo.tw/event/ZtDbMU/tie-dao-zhu-ti-cheng-shi-zou-du-kan-de-jian-yu-kan-bu-jian-d",
         "tags": [
           "下週末"
@@ -2200,7 +2739,7 @@
           "end": "2027-01-09"
         },
         "business_hours": "",
-        "summary": "台北 · 北投文物館 (10天後)",
+        "summary": "台北 · 北投文物館 (9天後)",
         "source_url": "https://wekengo.tw/event/owU1lr/yao-guai-xun-wei-ji-zhang-qu-xiang-yang-xin-yuan-xian-ding-r",
         "tags": [
           "下週末"
@@ -2230,12 +2769,43 @@
           "end": "2027-01-09"
         },
         "business_hours": "",
-        "summary": "新北 · 塭仔底濕地公園 (10天後)",
+        "summary": "新北 · 塭仔底濕地公園 (9天後)",
         "source_url": "https://wekengo.tw/event/sWdJ8j/da-di-de-diao-se-pan-yu-cang-bao-he-wen-zai-di-shi-di-gong-y",
         "tags": [
           "下週末"
         ],
         "image_url": "https://www.beclass.com/share/202612/31529656b2931045f1681013r.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "8fc60de25163",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.617955,
+          25.0593335
+        ]
+      },
+      "properties": {
+        "title": "THE HYUNDAI POP-UP 韓國現代百貨快閃（LaLaport 南港）",
+        "category": "popup",
+        "categories": [
+          "popup"
+        ],
+        "venue_name": "LaLaport 南港 1F 西二門（台北市南港區經貿二路131號・捷運南港展覽館站1號出口步行約3分）",
+        "period": {
+          "start": "2027-01-08",
+          "end": "2027-04-11"
+        },
+        "business_hours": "週日至週四11:00〜21:30；週五、週六及國定假日11:00〜22:00",
+        "summary": "韓國現代百貨的快閃專區，約每兩週換一個韓國品牌：1/8–1/21 為宋江代言的花萃保養 OHIR（白山茶花潤唇精華首賣），1/22 起換首爾女裝 The Barnnet（消費滿 NT$4,000 送台灣限定珍奶小熊 T 恤，每日20件），後續品牌檔期見官方公告。",
+        "source_url": "https://keedan.com/track/2026/12/23/the-hyundai-pop-up-lalaport-nangang-2027/",
+        "tags": [
+          "下週末",
+          "農曆春節連假",
+          "228連假"
+        ]
       }
     },
     {
@@ -2260,12 +2830,41 @@
           "end": "2027-01-10"
         },
         "business_hours": "",
-        "summary": "台北 · 臺北表演藝術中心 球劇場 (9天後)",
+        "summary": "台北 · 臺北表演藝術中心 球劇場 (8天後)",
         "source_url": "https://wekengo.tw/event/VTYzXm/mi-te-dong-wu-le-yuan-doremi-xi-lie-dou",
         "tags": [
           "下週末"
         ],
         "image_url": "https://s3.resource.opentix.life/upload/program/1785490212148EJCbNYNoCa.jpeg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "8149174375f2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5662931,
+          25.0344124
+        ]
+      },
+      "properties": {
+        "title": "《戀與深空》「紅鸞與君赴」三週年特別快閃（微風南山）",
+        "category": "anime",
+        "categories": [
+          "anime"
+        ],
+        "venue_name": "微風南山 1F 北側戶外場地（台北市信義區松智路17號）",
+        "period": {
+          "start": "2027-01-06",
+          "end": "2027-01-19"
+        },
+        "business_hours": "依現場公告",
+        "summary": "《戀與深空》三週年版本「白首共此約」（12/29 上線）把遊戲中的中式大婚場景搬進現實。同期台灣、香港推出「紅袖珍影，良辰緣定」限定拍貼合作（JUST.FOTO、SNAPSHOT，1/1–1/30），五位男主角各有專屬拍照框；詳細活動內容以官方 Facebook 公告為準。",
+        "source_url": "https://gnn.gamer.com.tw/detail.php?sn=317659",
+        "tags": [
+          "下週末"
+        ]
       }
     },
     {
@@ -2350,7 +2949,7 @@
           "end": "2027-02-07"
         },
         "business_hours": "",
-        "summary": "新北 · 府中15 新北市紀錄片放映院 (4天後)",
+        "summary": "新北 · 府中15 新北市紀錄片放映院 (3天後)",
         "source_url": "https://wekengo.tw/event/JPrpaE/fei-yue-mi-wu-hai",
         "tags": [
           "本週末",
@@ -2359,6 +2958,38 @@
           "農曆春節連假"
         ],
         "image_url": "https://www.fuzhong15.ntpc.gov.tw/files/file_pool/1/0q352034002063862054/%e9%a3%9b%e8%b6%8a%e8%bf%b7%e9%9c%a7%e6%b5%b7%20%283%29.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ddc076e716d8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.51437,
+          25.043643
+        ]
+      },
+      "properties": {
+        "title": "【地球you & me】恐龍石光跡",
+        "category": "親子",
+        "categories": [
+          "親子"
+        ],
+        "venue_name": "國立臺灣博物館 臺博館古生物館",
+        "period": {
+          "start": "2027-01-03",
+          "end": "2027-01-10"
+        },
+        "business_hours": "",
+        "summary": "台北 · 國立臺灣博物館 臺博館古生物館 (3天後)",
+        "source_url": "https://wekengo.tw/event/yzKur3/di-qiu-youme-kong-long-shi-guang-ji",
+        "tags": [
+          "本週末",
+          "跨年元旦連假",
+          "元旦連假"
+        ],
+        "image_url": "https://event.culture.tw/userFiles/NTM/JpgFile/01/90035/90035.jpg"
       }
     },
     {
@@ -2383,7 +3014,7 @@
           "end": "2027-01-03"
         },
         "business_hours": "",
-        "summary": "台北 · 博客來書店閱讀山丘 (4天後)",
+        "summary": "台北 · 博客來書店閱讀山丘 (3天後)",
         "source_url": "https://wekengo.tw/event/hAOQBv/shi-lai-yun-zhuan-le-ying-xin-chun-shi-ge-you-le-yuan-dai-do",
         "tags": [
           "本週末",
@@ -2415,7 +3046,7 @@
           "end": "2027-01-03"
         },
         "business_hours": "",
-        "summary": "台北 · 林安泰古厝 (4天後)",
+        "summary": "台北 · 林安泰古厝 (3天後)",
         "source_url": "https://wekengo.tw/event/NUWhzX/cheng-shi-gu-shi-xing-lv-yuan-shan-xiao-lv-xing-zou-jin-tai",
         "tags": [
           "本週末",
@@ -2447,7 +3078,7 @@
           "end": "2027-03-28"
         },
         "business_hours": "",
-        "summary": "台北 · 臺北花博公園 (3天後)",
+        "summary": "台北 · 臺北花博公園 (2天後)",
         "source_url": "https://wekengo.tw/event/63HGgx/hua-bo-nong-min-shi-ji-taipeiexpofar",
         "tags": [
           "本週末",
@@ -2481,7 +3112,7 @@
           "end": "2027-03-21"
         },
         "business_hours": "",
-        "summary": "新北 · 空軍三重一村(地址：新北市三重區正義南路86巷9號) (3天後)",
+        "summary": "新北 · 空軍三重一村(地址：新北市三重區正義南路86巷9號) (2天後)",
         "source_url": "https://wekengo.tw/event/GHyIUc/2027-kong-jun-san-chong-yi-cun",
         "tags": [
           "本週末",
@@ -2491,6 +3122,38 @@
           "228連假"
         ],
         "image_url": "https://17847market.com.tw/wp-content/uploads/2026/12/110060b2-ba2b-4eb6-ad57-a0a615fc42db-1024x1024.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "a80a606107d7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.511207,
+          25.048772
+        ]
+      },
+      "properties": {
+        "title": "【一日小匠師】假日親子手作體驗",
+        "category": "親子",
+        "categories": [
+          "親子"
+        ],
+        "venue_name": "國立臺灣博物館 臺博館鐵道部園區",
+        "period": {
+          "start": "2027-01-02",
+          "end": "2027-01-16"
+        },
+        "business_hours": "",
+        "summary": "台北 · 國立臺灣博物館 臺博館鐵道部園區 (2天後)",
+        "source_url": "https://wekengo.tw/event/pH0Dkl/yi-ri-xiao-jiang-shi-jia-ri-qin-zi-shou-zuo-ti-yan-huo-dong",
+        "tags": [
+          "本週末",
+          "跨年元旦連假",
+          "元旦連假"
+        ],
+        "image_url": "https://event.culture.tw/userFiles/NTM/JpgFile/01/60167/AD/60167_0_0_412646.png"
       }
     },
     {
@@ -2522,7 +3185,39 @@
           "跨年元旦連假",
           "元旦連假"
         ],
-        "image_url": "https://17847market.com.tw/wp-content/uploads/2026/12/古著停車場-1024x512.jpg"
+        "image_url": "https://static.accupass.com/eventbanner/2612282326032004198808_P520x260.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "99fdd625c848",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.519443,
+          25.102789
+        ]
+      },
+      "properties": {
+        "title": "《海底歷險記》3D親子歌舞劇 台北場",
+        "category": "親子",
+        "categories": [
+          "親子"
+        ],
+        "venue_name": "臺灣戲曲中心大表演廳",
+        "period": {
+          "start": "2027-01-02",
+          "end": "2027-01-03"
+        },
+        "business_hours": "",
+        "summary": "台北 · 臺灣戲曲中心大表演廳 (2天後)",
+        "source_url": "https://wekengo.tw/event/hAyRBv/fa-lan-zi-yu-peng-you-men-hai-di-li-xian-ji-chen-jin-shi-qi",
+        "tags": [
+          "本週末",
+          "跨年元旦連假",
+          "元旦連假"
+        ],
+        "image_url": "https://imgs2.utiki.com.tw/Data/TIXFUN/Images/UTK2401/Q029URMF_V.JPG"
       }
     },
     {
@@ -2547,7 +3242,7 @@
           "end": "2027-01-03"
         },
         "business_hours": "",
-        "summary": "台北 · 臺北表演藝術中心 (3天後)",
+        "summary": "台北 · 臺北表演藝術中心 (2天後)",
         "source_url": "https://wekengo.tw/event/g16kHJ/2027-bei-yi-yan-xuan-wan-jia-ma-la-song",
         "tags": [
           "本週末",
@@ -2579,7 +3274,7 @@
           "end": "2027-01-02"
         },
         "business_hours": "",
-        "summary": "台北 · 捷運小巨蛋站3號出口 (3天後)",
+        "summary": "台北 · 捷運小巨蛋站3號出口 (2天後)",
         "source_url": "https://wekengo.tw/event/tN4FyJ/song-shan-di-fang-xue-116-nian-1-yue-2-ri-gong-yi-dao-lan-so",
         "tags": [
           "本週末",
@@ -2611,7 +3306,7 @@
           "end": "2027-01-02"
         },
         "business_hours": "",
-        "summary": "新北 · 捷運新莊站2號出口 (3天後)",
+        "summary": "新北 · 捷運新莊站2號出口 (2天後)",
         "source_url": "https://wekengo.tw/event/kZmYKT/cheng-shi-gu-shi-xing-lv-xin-zhuang-xiao-lv-xing-san-bai-nia",
         "tags": [
           "本週末",
@@ -2643,7 +3338,7 @@
           "end": "2027-07-04"
         },
         "business_hours": "",
-        "summary": "新北 · 新美河購物廣場 1F (地址：新北市新店區中央路159號 ) (2天後)",
+        "summary": "新北 · 新美河購物廣場 1F (地址：新北市新店區中央路159號 ) (明天)",
         "source_url": "https://wekengo.tw/event/e1Pz6l/2027-xin-mei-he-gou-wu-guang-chang-yong-xu-xing-dong-ri-er-s",
         "tags": [
           "本週末",
@@ -2677,7 +3372,7 @@
           "end": "2027-06-30"
         },
         "business_hours": "",
-        "summary": "台北 · XR沉浸玩家 (松山文創園區 A7棟 東向製菸工廠2樓) (2天後)",
+        "summary": "台北 · XR沉浸玩家 (松山文創園區 A7棟 東向製菸工廠2樓) (明天)",
         "source_url": "https://wekengo.tw/event/h5XjBv/sheng-ming-de-ji-yuan-yi-chang-chuan-yue-di-qiu-35-yi-nian-d",
         "tags": [
           "本週末",
@@ -2744,7 +3439,7 @@
           "end": "2027-03-28"
         },
         "business_hours": "",
-        "summary": "台北 · 國立臺灣科學教育館 (地址：台北市士林區士商路189號) (2天後)",
+        "summary": "台北 · 國立臺灣科學教育館 (地址：台北市士林區士商路189號) (明天)",
         "source_url": "https://wekengo.tw/event/PGM1NM/2027-shi-lin-ke-jiao-guan",
         "tags": [
           "本週末",
@@ -2778,7 +3473,7 @@
           "end": "2027-02-11"
         },
         "business_hours": "",
-        "summary": "新北 · 府中15 新北市紀錄片放映院 (2天後)",
+        "summary": "新北 · 府中15 新北市紀錄片放映院 (明天)",
         "source_url": "https://wekengo.tw/event/owPRlr/ni-zhuan-shang-ban-chang",
         "tags": [
           "本週末",
@@ -2811,7 +3506,7 @@
           "end": "2027-02-03"
         },
         "business_hours": "",
-        "summary": "台北 · 總統府 (2天後)",
+        "summary": "台北 · 總統府 (明天)",
         "source_url": "https://wekengo.tw/event/hAecBv/zong-tong-ji-fu-zong-tong-yang-nian-chun-lian-hong-bao-dai-f",
         "tags": [
           "本週末",
@@ -2843,7 +3538,7 @@
           "end": "2027-01-31"
         },
         "business_hours": "",
-        "summary": "台北 · 西門町電影公園 (2天後)",
+        "summary": "台北 · 西門町電影公園 (明天)",
         "source_url": "https://wekengo.tw/event/Aqa7s1/tan-wan-shi-ji",
         "tags": [
           "本週末",
@@ -2937,7 +3632,7 @@
           "end": "2027-01-03"
         },
         "business_hours": "",
-        "summary": "台北 · CITYLINK松山壹號店 (2天後)",
+        "summary": "台北 · CITYLINK松山壹號店 (明天)",
         "source_url": "https://wekengo.tw/event/NU1wzX/chun-shi-ji-hao-yun-xin-sheng-huo-citylink-song-shan-yi-hao",
         "tags": [
           "本週末",
@@ -2945,6 +3640,38 @@
           "元旦連假"
         ],
         "image_url": "https://static.wixstatic.com/media/fea5bf_561cf692e1b64f899eb72266be2ab67c~mv2.png/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "9e93e621cd1f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.514722,
+          25.096944
+        ]
+      },
+      "properties": {
+        "title": "《屋頂動物園：超完美派對》",
+        "category": "親子",
+        "categories": [
+          "親子"
+        ],
+        "venue_name": "兒童新樂園 DDBox",
+        "period": {
+          "start": "2027-01-01",
+          "end": "2027-01-02"
+        },
+        "business_hours": "",
+        "summary": "台北 · 兒童新樂園 DDBox (明天)",
+        "source_url": "https://wekengo.tw/event/EQtWhx/ddbox2027-wu-ding-dong-wu-yuan-chao-wan-mei-pai-dui",
+        "tags": [
+          "本週末",
+          "跨年元旦連假",
+          "元旦連假"
+        ],
+        "image_url": "https://imgs2.utiki.com.tw/Data/TIXFUN/Images/UTK2401/Q02BIA43_V.JPG"
       }
     },
     {
@@ -2969,13 +3696,13 @@
           "end": "2027-01-01"
         },
         "business_hours": "",
-        "summary": "台北 · 臺北市政府前廣場 (2天後)",
+        "summary": "台北 · 臺北市政府前廣場 (明天)",
         "source_url": "https://wekengo.tw/event/uUPx2Y/116-nian-tai-bei-shi-yuan-dan-sheng-qi-lu-pao",
         "tags": [
           "跨年元旦連假",
           "元旦連假"
         ],
-        "image_url": "https://cdntwirunner.biji.co/reg/841/77486de1adc231c69398f1a3a19150d4.webp"
+        "image_url": "https://cdntwrunning.biji.co/8f92b3ac8a3753aedae1eaa831f1740cec5decca5ed3d6b8079e2e7e7bacc9f2.jpg"
       }
     },
     {
@@ -3000,7 +3727,7 @@
           "end": "2027-01-01"
         },
         "business_hours": "",
-        "summary": "台北 · 陽明山國家公園遊客中心 (2天後)",
+        "summary": "台北 · 陽明山國家公園遊客中心 (明天)",
         "source_url": "https://wekengo.tw/event/KMCe5Q/xin-nian-di-yi-tian-deng-shang-tai-bei-zui-gao-feng-yang-min",
         "tags": [
           "跨年元旦連假",
@@ -3031,7 +3758,7 @@
           "end": "2027-01-01"
         },
         "business_hours": "",
-        "summary": "台北 · 貓空纜車動物園站 (2天後)",
+        "summary": "台北 · 貓空纜車動物園站 (明天)",
         "source_url": "https://wekengo.tw/event/QZWcA4/mao-lan-ying-xin-shou-fa-deng-tian-kong-lv-zhou-xiang-ming-d",
         "tags": [
           "跨年元旦連假",
@@ -3062,7 +3789,7 @@
           "end": "2027-01-01"
         },
         "business_hours": "",
-        "summary": "台北 · 國父紀念館 (2天後)",
+        "summary": "台北 · 國父紀念館 (明天)",
         "source_url": "https://wekengo.tw/event/hQOABv/tai-bei-kua-nian-bu-san-chang-dao-guo-guan-xu-tan-high-zheng",
         "tags": [
           "跨年元旦連假",
@@ -3093,7 +3820,7 @@
           "end": "2027-01-01"
         },
         "business_hours": "",
-        "summary": "新北 · 新北市市民廣場 (2天後)",
+        "summary": "新北 · 新北市市民廣場 (明天)",
         "source_url": "https://wekengo.tw/event/ruFZCl/116-nian-xin-bei-shi-yuan-dan-sheng-qi-huo-dong",
         "tags": [
           "跨年元旦連假",
@@ -3285,7 +4012,7 @@
           "end": "2027-01-03"
         },
         "business_hours": "",
-        "summary": "台北 · 圓山花博園區MAJI商城貨櫃村前方區域 (明天)",
+        "summary": "台北 · 圓山花博園區MAJI商城貨櫃村前方區域 (今天)",
         "source_url": "https://wekengo.tw/event/83BnR0/huan-le-shi-ji-gun-kua-nian-bu-da-yang-shi-er-yue-kua-nian-s",
         "tags": [
           "本週末",
@@ -3317,7 +4044,7 @@
           "end": "2027-01-03"
         },
         "business_hours": "",
-        "summary": "台北 · CITYLINK 南港店 AB棟1F廣場 (明天)",
+        "summary": "台北 · CITYLINK 南港店 AB棟1F廣場 (今天)",
         "source_url": "https://wekengo.tw/event/uUeQ2Y/2027-xin-nian-qi-yu-ji",
         "tags": [
           "本週末",
@@ -3380,7 +4107,7 @@
           "end": "2027-01-01"
         },
         "business_hours": "",
-        "summary": "台北 · La Fin Taipei (明天)",
+        "summary": "台北 · La Fin Taipei (今天)",
         "source_url": "https://wekengo.tw/event/kZ0wKT",
         "tags": [
           "跨年元旦連假",
@@ -3411,44 +4138,13 @@
           "end": "2027-01-01"
         },
         "business_hours": "",
-        "summary": "台北 · 台北市自來水園區公園 (明天)",
+        "summary": "台北 · 台北市自來水園區公園 (今天)",
         "source_url": "https://wekengo.tw/event/LgRcpH/qi-huan-kua-nian-psychedelicnye202627",
         "tags": [
           "跨年元旦連假",
           "元旦連假"
         ],
         "image_url": "https://assets.kktix.io/upload_images/597497/edc5524803887bc4_medium.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "01896a302dd3",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.560278,
-          25.082923
-        ]
-      },
-      "properties": {
-        "title": "CLUB 2000 文藝復興跨年派對",
-        "category": "派對",
-        "categories": [
-          "派對"
-        ],
-        "venue_name": "台北大直英迪格酒店 BAR DI",
-        "period": {
-          "start": "2026-12-31",
-          "end": "2027-01-01"
-        },
-        "business_hours": "",
-        "summary": "台北 · 台北大直英迪格酒店 BAR DI (明天)",
-        "source_url": "https://wekengo.tw/event/eTrI6l/tai-bei-da-zhi-ying-di-ge-jiu-dian-club2000-wen-yi-fu-xing-k",
-        "tags": [
-          "跨年元旦連假",
-          "元旦連假"
-        ],
-        "image_url": "https://static.accupass.com/eventbanner/2611180804107017655050_P520x260.jpg"
       }
     },
     {
@@ -3473,13 +4169,44 @@
           "end": "2027-01-01"
         },
         "business_hours": "",
-        "summary": "台北 · Try Now Town (明天)",
+        "summary": "台北 · Try Now Town (今天)",
         "source_url": "https://wekengo.tw/event/pbQ0kl/trynowtown2627-da-zhi-kua-nian-dao-shu-pai-dui-dj-diao-jiu-d",
         "tags": [
           "跨年元旦連假",
           "元旦連假"
         ],
         "image_url": "https://static.accupass.com/eventbanner/2612020328317747191210_P520x260.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01896a302dd3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.560278,
+          25.082923
+        ]
+      },
+      "properties": {
+        "title": "CLUB 2000 文藝復興跨年派對",
+        "category": "派對",
+        "categories": [
+          "派對"
+        ],
+        "venue_name": "台北大直英迪格酒店 BAR DI",
+        "period": {
+          "start": "2026-12-31",
+          "end": "2027-01-01"
+        },
+        "business_hours": "",
+        "summary": "台北 · 台北大直英迪格酒店 BAR DI (今天)",
+        "source_url": "https://wekengo.tw/event/eTrI6l/tai-bei-da-zhi-ying-di-ge-jiu-dian-club2000-wen-yi-fu-xing-k",
+        "tags": [
+          "跨年元旦連假",
+          "元旦連假"
+        ],
+        "image_url": "https://static.accupass.com/eventbanner/2611180804107017655050_P520x260.jpg"
       }
     },
     {
@@ -3504,13 +4231,73 @@
           "end": "2027-01-01"
         },
         "business_hours": "",
-        "summary": "台北 · Billboard Live TAIPEI (明天)",
+        "summary": "台北 · Billboard Live TAIPEI (今天)",
         "source_url": "https://wekengo.tw/event/AnYzs1/billboardcountdown2027-kua-nian-sheng-dian",
         "tags": [
           "跨年元旦連假",
           "元旦連假"
         ],
         "image_url": "https://cdn.sanity.io/images/j7v3ih3b/production/d9f75e2880cb04bd5e507354688ab78ca74b0237-3601x2251.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "5de94c09a7e9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.439038,
+          25.1695669
+        ]
+      },
+      "properties": {
+        "title": "2027 閃耀新北1314跨河煙火",
+        "category": "節慶",
+        "categories": [
+          "節慶"
+        ],
+        "venue_name": "新北淡水金色水岸（淡水區環河道路）",
+        "period": {
+          "start": "2026-12-31",
+          "end": "2026-12-31"
+        },
+        "business_hours": "16:00–21:15（煙火 20:27，長 13 分 14 秒）",
+        "summary": "第6屆新北跨年煙火，主題「仰望・河口的那道光」，逾2公里超廣角煙火在淡水金色水岸河中央施放；淡水、八里雙岸設10大觀賞點與舞台。16:00起金色水岸廣場有特色市集，紙風車劇團、新象創作劇團、YOYO家族、八角塔男聲合唱團、Fubon Angels、江美琪、范逸臣接力演出。主辦：新北市政府。",
+        "source_url": "https://newtaipei.travel/zh-tw/calendar/detail/4147",
+        "tags": [
+          "跨年元旦連假"
+        ],
+        "image_url": "https://newtaipei.travel/content/images/articles/75038/articles-image-3dtt8srgm0ewavr6jhsw5w.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "a27a4d32443e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.51899,
+          25.050694
+        ]
+      },
+      "properties": {
+        "title": "當代館，晚點見：全日系列活動",
+        "category": "親子",
+        "categories": [
+          "親子"
+        ],
+        "venue_name": "台北當代藝術館",
+        "period": {
+          "start": "2026-12-31",
+          "end": "2026-12-31"
+        },
+        "business_hours": "",
+        "summary": "台北 · 台北當代藝術館 (今天)",
+        "source_url": "https://wekengo.tw/event/nrRQqf/dang-dai-guan-wan-dian-jian-20261231-quan-ri-xi-lie-huo-dong",
+        "tags": [
+          "跨年元旦連假"
+        ],
+        "image_url": "https://www.mocataipei.org.tw/upload/2026_12_308/20261230004625vz6c52CPk2.jpg"
       }
     },
     {
@@ -3536,12 +4323,72 @@
           "end": "2026-12-31"
         },
         "business_hours": "",
-        "summary": "台北 · 臺北市兒童新樂園 (明天)",
+        "summary": "台北 · 臺北市兒童新樂園 (今天)",
         "source_url": "https://wekengo.tw/event/9efjFq/tai-bei-di-yi-fa-shi-jie-ling-shi-cha-er-tong-xin-le-yuan-yi",
         "tags": [
           "跨年元旦連假"
         ],
         "image_url": "https://www-ws.gov.taipei/001/Upload/405/relpic/10162/9758291/2552343b-d756-40d2-aa5d-dc52df0238d3@710x470.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "9acb519d14c6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.441459,
+          25.168909
+        ]
+      },
+      "properties": {
+        "title": "紙風車劇團《巫頂環遊世界》淡水場",
+        "category": "親子",
+        "categories": [
+          "親子"
+        ],
+        "venue_name": "新北淡水金色水岸",
+        "period": {
+          "start": "2026-12-31",
+          "end": "2026-12-31"
+        },
+        "business_hours": "",
+        "summary": "新北 · 新北淡水金色水岸 (今天)",
+        "source_url": "https://wekengo.tw/event/ZtGtMU/zhi-feng-che-ju-tuan-wu-ding-huan-you-shi-jie-dan-shui-chang",
+        "tags": [
+          "跨年元旦連假"
+        ],
+        "image_url": "https://www.paperwindmill.com.tw/uploads/images/works/202604/991cb8bc77c730a159eae6372c9b4d14.jpeg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "a4bfda4d4c79",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.438173,
+          25.171647
+        ]
+      },
+      "properties": {
+        "title": "【跨年限定｜淡江大橋絹印提袋 DIY】",
+        "category": "親子",
+        "categories": [
+          "親子"
+        ],
+        "venue_name": "淡水金色水岸",
+        "period": {
+          "start": "2026-12-31",
+          "end": "2026-12-31"
+        },
+        "business_hours": "",
+        "summary": "新北 · 淡水金色水岸 (今天)",
+        "source_url": "https://wekengo.tw/event/zLyZcw/kua-nian-xian-ding-dan-jiang-da-qiao-juan-yin-ti-dai-diy",
+        "tags": [
+          "跨年元旦連假"
+        ],
+        "image_url": "https://static.accupass.com/eventbanner/2612280507191211536422_P520x260.jpg"
       }
     },
     {
@@ -3566,7 +4413,7 @@
           "end": "2026-12-31"
         },
         "business_hours": "",
-        "summary": "新北 · 新北淡水金色水岸 (地址：新北市淡水區環河道路 ) (明天)",
+        "summary": "新北 · 新北淡水金色水岸 (地址：新北市淡水區環河道路 ) (今天)",
         "source_url": "https://wekengo.tw/event/RTDueN/2026-xin-bei-nian-mo-shi-ji-cun-she-ji-shi-dan-shui-he-an-sh",
         "tags": [
           "跨年元旦連假"
@@ -3596,7 +4443,7 @@
           "end": "2026-12-31"
         },
         "business_hours": "",
-        "summary": "新北 · 磺嘴山生態保護區 (明天)",
+        "summary": "新北 · 磺嘴山生態保護區 (今天)",
         "source_url": "https://wekengo.tw/event/A3xrs1/tai-wan-fu-shi-shan-huang-zui-shan-cui-cui-gu-mi-jing-xing-c",
         "tags": [
           "跨年元旦連假"
@@ -3626,42 +4473,12 @@
           "end": "2026-12-31"
         },
         "business_hours": "",
-        "summary": "新北 · 淡水捷運站1號出口 (明天)",
+        "summary": "新北 · 淡水捷運站1號出口 (今天)",
         "source_url": "https://wekengo.tw/event/96O7Fq/dan-shui-xiao-lv-xing-tai-bei-shi-ren-ben-jiao-tong-an-quan",
         "tags": [
           "跨年元旦連假"
         ],
         "image_url": "https://www.beclass.com/share/202612/31529696b2e0cf0e8d120236r.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "33a2d9dac839",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.441459,
-          25.168909
-        ]
-      },
-      "properties": {
-        "title": "2027閃耀新北1314跨河煙火",
-        "category": "節慶",
-        "categories": [
-          "節慶"
-        ],
-        "venue_name": "新北市淡水金色水岸",
-        "period": {
-          "start": "2026-12-31",
-          "end": "2026-12-31"
-        },
-        "business_hours": "",
-        "summary": "新北 · 新北市淡水金色水岸 (明天)",
-        "source_url": "https://wekengo.tw/event/xB8soC/dan-jiang-da-qiao-tong-che-hou-shou-chang-kua-he-sheng-shi-h",
-        "tags": [
-          "跨年元旦連假"
-        ],
-        "image_url": "https://newtaipei.travel/content/images/articles/75038/articles-image-3dtt8srgm0ewavr6jhsw5w.jpg"
       }
     },
     {
@@ -3847,7 +4664,7 @@
           "end": "2026-12-31"
         },
         "business_hours": "",
-        "summary": "台北 · 無印良品美麗華門市 (進行中・明天結束)",
+        "summary": "台北 · 無印良品美麗華門市 (進行中・今天結束)",
         "source_url": "https://wekengo.tw/event/GRVWUc/2026-chun-chi-bo-li-gong-fang-springpoolglassstudio12281231",
         "tags": [
           "跨年元旦連假"
@@ -3866,7 +4683,7 @@
         ]
       },
       "properties": {
-        "title": "2026蜂癒山行｜上山拍一趟",
+        "title": "蜂癒山行｜上山拍一趟，2027 年四場",
         "category": "戶外",
         "categories": [
           "戶外"
@@ -3874,16 +4691,17 @@
         "venue_name": "南港製茶廠",
         "period": {
           "start": "2026-12-26",
-          "end": "2027-02-21"
+          "end": "2027-04-11"
         },
         "business_hours": "",
-        "summary": "台北 · 南港製茶廠 (進行中・剩53天)",
+        "summary": "台北 · 南港製茶廠 (進行中・剩101天)",
         "source_url": "https://wekengo.tw/event/4lqcOl/20261226-feng-yu-shan-xing-shang-shan-pai-yi-tang-yong-ai-ji",
         "tags": [
           "本週末",
           "跨年元旦連假",
           "元旦連假",
-          "農曆春節連假"
+          "農曆春節連假",
+          "228連假"
         ],
         "image_url": "https://www.beclass.com/share/202612/315295e6b1f93e59c4ac0325r.jpg"
       }
@@ -3910,7 +4728,7 @@
           "end": "2027-02-20"
         },
         "business_hours": "",
-        "summary": "台北 · 南海學園周邊文化場域 (進行中・剩52天)",
+        "summary": "台北 · 南海學園周邊文化場域 (進行中・剩51天)",
         "source_url": "https://wekengo.tw/event/yzl7r3/jiu-xiang-man-you-cheng-shi-zou-du-ren-wen-ti-yan",
         "tags": [
           "本週末",
@@ -3919,6 +4737,38 @@
           "農曆春節連假"
         ],
         "image_url": "https://event.culture.tw/userFiles/NMH/JpgFile/01/60074/AD/60074_0_0_986647.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "8ac51bd14d8e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5439615,
+          25.0615911
+        ]
+      },
+      "properties": {
+        "title": "《魔物獵人：旅人》× 八方雲集・梁社漢排骨「冒險者的補給營地」",
+        "category": "food",
+        "categories": [
+          "food"
+        ],
+        "venue_name": "八方雲集 台北復北店（台北市中山區復興北路398號，主題店）",
+        "period": {
+          "start": "2026-12-26",
+          "end": "2027-02-05"
+        },
+        "business_hours": "依各門市營業時間（台北復北店 10:30–21:30）",
+        "summary": "聯名套餐活動：八方雲集全台門市 12/26–1/24 推 3 款聯名套餐，梁社漢排骨全台門市 1/8–2/5 接棒推 2 款；買聯名套餐送限量虛寶刮刮卡與小卡盲包。主題店為八方雲集台北復北店與高雄鳳山五甲店，於主題店購買並出示遊戲畫面，加贈限量壓克力鑰匙圈（2 款，送完為止）。",
+        "source_url": "https://www.4gamers.com.tw/news/detail/84244/monster-hunter-outlanders-8way-buygood-collab",
+        "tags": [
+          "本週末",
+          "跨年元旦連假",
+          "元旦連假",
+          "農曆春節連假"
+        ]
       }
     },
     {
@@ -4020,6 +4870,37 @@
     },
     {
       "type": "Feature",
+      "id": "a747325b6c5c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5448109,
+          25.0459549
+        ]
+      },
+      "properties": {
+        "title": "SATUR 快閃店（微風廣場 SHINSEGAE HYPER GROUND）",
+        "category": "popup",
+        "categories": [
+          "popup"
+        ],
+        "venue_name": "微風廣場 1F SHINSEGAE HYPER GROUND（台北市松山區復興南路一段39號）",
+        "period": {
+          "start": "2026-12-25",
+          "end": "2027-01-14"
+        },
+        "business_hours": "依微風廣場營業時間",
+        "summary": "首爾設計師品牌 SATUR 首度進駐台北微風廣場，帶來 2026 秋冬系列：馬海毛針織、復古飛行夾克與 Logo 老帽等，指定商品 75 折起。2027/1/10 14:00–16:00 男團 Ni!KA 一日店長。",
+        "source_url": "https://udn.com/news/story/7270/9968159",
+        "tags": [
+          "本週末",
+          "跨年元旦連假",
+          "元旦連假"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "b8764b21e3e4",
       "geometry": {
         "type": "Point",
@@ -4071,7 +4952,7 @@
           "end": "2027-01-03"
         },
         "business_hours": "",
-        "summary": "新北 · 新北市立黃金博物館 (進行中・剩4天)",
+        "summary": "新北 · 新北市立黃金博物館 (進行中・剩3天)",
         "source_url": "https://wekengo.tw/event/2KhhY5/jin-guang-ye-dan-cui-can-yuan-dan-xi-lie-huo-dong",
         "tags": [
           "本週末",
@@ -4134,7 +5015,7 @@
           "end": "2027-01-03"
         },
         "business_hours": "",
-        "summary": "新北 · 深澳鐵道自行車 (進行中・剩4天)",
+        "summary": "新北 · 深澳鐵道自行車 (進行中・剩3天)",
         "source_url": "https://wekengo.tw/event/F6fsGX/xin-bei-shen-ao-tie-dao-zi-xing-che-ye-dan-huan-le-yi-fan-sh",
         "tags": [
           "本週末",
@@ -4491,7 +5372,7 @@
           "end": "2027-02-21"
         },
         "business_hours": "",
-        "summary": "台北 · 臺北東區商圈 (進行中・剩53天)",
+        "summary": "台北 · 臺北東區商圈 (進行中・剩52天)",
         "source_url": "https://wekengo.tw/event/3S4oWp/dong-qu-qi-huan-xun-yang-ye-wu-da-chao-yang-jin-zhu-zhong-xi",
         "tags": [
           "本週末",
@@ -4500,6 +5381,37 @@
           "農曆春節連假"
         ],
         "image_url": "https://www-ws.gov.taipei/001/Upload/409/relpic/10162/9756705/adb469ee-2423-43bc-978b-95f3b0726d50.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "8158a7ee94e3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5210984,
+          25.0520853
+        ]
+      },
+      "properties": {
+        "title": "NANGA 期間限定店（新光三越台北南西店三館）",
+        "category": "popup",
+        "categories": [
+          "popup"
+        ],
+        "venue_name": "新光三越台北南西店三館 1F（台北市中山區南京西路15號）",
+        "period": {
+          "start": "2026-12-18",
+          "end": "2027-01-31"
+        },
+        "business_hours": "週日至週四 11:00–21:30 / 週五、週六 11:00–22:00",
+        "summary": "日本滋賀羽絨品牌 NANGA 首度進駐台北中山商圈，以「FEEL THE OUTDOORS LIVE IN THE CITY」為題，展出丹寧羽絨外套等 2026 秋冬系列。",
+        "source_url": "https://tw.store.nanga.jp/blog/posts/nanga-taiwan-26fw-pop-up-shop",
+        "tags": [
+          "本週末",
+          "跨年元旦連假",
+          "元旦連假"
+        ]
       }
     },
     {
@@ -4524,7 +5436,7 @@
           "end": "2027-01-17"
         },
         "business_hours": "",
-        "summary": "台北 · 西門町商圈 (進行中・剩18天)",
+        "summary": "台北 · 西門町商圈 (進行中・剩17天)",
         "source_url": "https://wekengo.tw/event/kZR3KT/2026-xi-men-play-le-gou-ting-bai-zao-te-qu-12-yue-18-ri-deng",
         "tags": [
           "本週末",
@@ -4811,7 +5723,7 @@
           "end": "2027-01-17"
         },
         "business_hours": "",
-        "summary": "台北 · 香堤大道 (進行中・剩18天)",
+        "summary": "台北 · 香堤大道 (進行中・剩17天)",
         "source_url": "https://wekengo.tw/event/2ku2Y5/tai-bei-kua-nian-x-wei-li-zai-na-li-xiao-cai-dan-jie-tou-xia",
         "tags": [
           "本週末",
@@ -4875,7 +5787,7 @@
           "end": "2027-02-20"
         },
         "business_hours": "",
-        "summary": "台北 · 行天宮附設玄空圖書館北投分館 (進行中・剩52天)",
+        "summary": "台北 · 行天宮附設玄空圖書館北投分館 (進行中・剩51天)",
         "source_url": "https://wekengo.tw/event/g7oaHJ/116-nian-huan-tian-xi-di-ying-xin-chun-jie-qing-te-bie-huo-d",
         "tags": [
           "本週末",
@@ -5066,7 +5978,7 @@
           "end": "2027-02-19"
         },
         "business_hours": "",
-        "summary": "新北 · 新北市淡水區淡水紅毛城、前清淡水關稅務司官邸 (進行中・剩51天)",
+        "summary": "新北 · 新北市淡水區淡水紅毛城、前清淡水關稅務司官邸 (進行中・剩50天)",
         "source_url": "https://wekengo.tw/event/kbdxKT/2026-guang-ying-dan-shui-x-yi-guo-wen-hua-shi-ji",
         "tags": [
           "本週末",
@@ -5075,6 +5987,37 @@
           "農曆春節連假"
         ],
         "image_url": "https://17847market.com.tw/wp-content/uploads/2026/12/933037046_10176103239265587_4183239910721570826_n-e1796541890600.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "307eb7d069e3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5258392,
+          25.0501405
+        ]
+      },
+      "properties": {
+        "title": "copenn.《INTO RESONANCE 振鳴撼動》快閃店（濕地 venue B1）",
+        "category": "popup",
+        "categories": [
+          "popup"
+        ],
+        "venue_name": "濕地 venue B1（台北市中山區林森北路107巷10號）",
+        "period": {
+          "start": "2026-12-11",
+          "end": "2027-01-29"
+        },
+        "business_hours": "週一至週五 12:00–20:00 / 週六、日 11:00–20:00（12/25–1/3 每日 11:00 開）",
+        "summary": "泰國曼谷香氛品牌 copenn. 二度登台，於濕地打造 60 坪沉浸式空間，首賣年度限定鈴鐺造型陶瓷擴香石禮盒與兩款新香調；單筆滿 NT$2,500 贈香氛片。",
+        "source_url": "https://marieclaire.com.tw/beauty/perfume-and-nails/97646",
+        "tags": [
+          "本週末",
+          "跨年元旦連假",
+          "元旦連假"
+        ]
       }
     },
     {
@@ -5223,7 +6166,7 @@
           "end": "2027-01-03"
         },
         "business_hours": "",
-        "summary": "台北 · 西門紅樓 (進行中・剩4天)",
+        "summary": "台北 · 西門紅樓 (進行中・剩3天)",
         "source_url": "https://wekengo.tw/event/ojcHlr/xue-luo-sen-lin-2026-xi-men-hong-lou-sheng-dan",
         "tags": [
           "本週末",
@@ -5255,7 +6198,7 @@
           "end": "2027-01-29"
         },
         "business_hours": "",
-        "summary": "台北 · 行天宮附設玄空圖書館北投分館 (進行中・剩30天)",
+        "summary": "台北 · 行天宮附設玄空圖書館北投分館 (進行中・剩29天)",
         "source_url": "https://wekengo.tw/event/bJPyZn/wan-zhuan-ke-xue-chuang-yi-han-jia",
         "tags": [
           "本週末",
@@ -5411,7 +6354,7 @@
           "end": "2027-02-21"
         },
         "business_hours": "",
-        "summary": "台北 · 1980室內樂集 (進行中・剩53天)",
+        "summary": "台北 · 1980室內樂集 (進行中・剩52天)",
         "source_url": "https://wekengo.tw/event/cFX5ua/xiao-xiao-yin-le-da-shi-ke-hai-zi-men-de-dong-ji-jiao-xiang",
         "tags": [
           "本週末",
@@ -5475,7 +6418,7 @@
           "end": "2027-06-27"
         },
         "business_hours": "",
-        "summary": "新北 · 新北市新店區中興路三段70號【裕隆城_誠品生活新店3樓實驗場】 (進行中・剩179天)",
+        "summary": "新北 · 新北市新店區中興路三段70號【裕隆城_誠品生活新店3樓實驗場】 (進行中・剩178天)",
         "source_url": "https://wekengo.tw/event/F8H4GX/20261242027630-meng-meng-zhu-er-tong-le-yuan-zai-cheng-pin-s",
         "tags": [
           "本週末",
@@ -5794,7 +6737,7 @@
           "end": "2027-05-01"
         },
         "business_hours": "",
-        "summary": "台北 · 臺北市內湖區農會 (進行中・剩122天)",
+        "summary": "台北 · 臺北市內湖區農會 (進行中・剩121天)",
         "source_url": "https://wekengo.tw/event/KV8u5Q/20262027-nei-hu-cao-mei-ji",
         "tags": [
           "本週末",
@@ -5861,7 +6804,7 @@
           "end": "2027-03-01"
         },
         "business_hours": "",
-        "summary": "台北 · 臺北天文館 (進行中・剩61天)",
+        "summary": "台北 · 臺北天文館 (進行中・剩60天)",
         "source_url": "https://wekengo.tw/event/s3Un8j/xing-ye-kua-nian-sui-mo-xing-kong-pai-dui-20262027-sheng-dan",
         "tags": [
           "本週末",
@@ -6082,42 +7025,12 @@
           "end": "2026-12-31"
         },
         "business_hours": "",
-        "summary": "新北 · 府中15 (進行中・明天結束)",
+        "summary": "新北 · 府中15 (進行中・今天結束)",
         "source_url": "https://wekengo.tw/event/RWY9eN/fu-zhong-15-shi-wu-zhou-nian-guan-qing-15eemore",
         "tags": [
           "跨年元旦連假"
         ],
         "image_url": "https://newtaipei.travel/content/images/articles/74472/articles-image-r2hojrg8oekpz-wumpoowq.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "503fa86ffc4d",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.530364,
-          25.0133837
-        ]
-      },
-      "properties": {
-        "title": "2026公館聖誕季",
-        "category": "節慶",
-        "categories": [
-          "節慶"
-        ],
-        "venue_name": "臺北自來水園區（中正區思源街1號）",
-        "period": {
-          "start": "2026-11-28",
-          "end": "2026-12-31"
-        },
-        "business_hours": "",
-        "summary": "「2026公館聖誕季 誕願與你 奇遇水博」結合古典建築、大片聖誕花海與璀璨夜間燈飾，打造濃厚的冬日過節儀式感。開幕日不僅免費入園並贈送限量暖心熱飲，期間更規劃校園藝文表演、水岸粉紅耶誕派對、葉樹涵教授領軍師大管樂隊的聖誕音樂會及商圈優惠抽獎，邀民眾漫步賞燈。",
-        "source_url": "https://www.travel.taipei/en/event-calendar/details/66781",
-        "tags": [
-          "跨年元旦連假"
-        ],
-        "image_url": "https://strolltimes.com/events/taipei/261203200341.webp"
       }
     },
     {
@@ -6268,7 +7181,7 @@
           "end": "2027-01-02"
         },
         "business_hours": "",
-        "summary": "台北 · 臺北車站一樓多功能展演區 (進行中・剩3天)",
+        "summary": "台北 · 臺北車站一樓多功能展演區 (進行中・剩2天)",
         "source_url": "https://wekengo.tw/event/SYj4Is/ye-dan-xing-yuan-qi-ji-zhi-sen-xing-yuan-ye-dan-shi-ji-tai-b",
         "tags": [
           "本週末",
@@ -6331,7 +7244,7 @@
           "end": "2027-02-21"
         },
         "business_hours": "",
-        "summary": "新北 · 新北市美術館 (進行中・剩53天)",
+        "summary": "新北 · 新北市美術館 (進行中・剩52天)",
         "source_url": "https://wekengo.tw/event/AMq5s1/2026-xin-bei-huan-le-ye-dan-cheng-xiang-ying-deng-qu-xin-mei",
         "tags": [
           "本週末",
@@ -6395,7 +7308,7 @@
           "end": "2027-11-14"
         },
         "business_hours": "",
-        "summary": "台北 · 國立臺灣科學教育館 (進行中・剩319天)",
+        "summary": "台北 · 國立臺灣科學教育館 (進行中・剩318天)",
         "source_url": "https://wekengo.tw/event/Qbv5A4/xiang-wan-hao-qi-qiu-zhi-lv-te-zhan",
         "tags": [
           "本週末",
@@ -6493,7 +7406,7 @@
           "end": "2027-02-20"
         },
         "business_hours": "",
-        "summary": "台北 · 臺北市立美術館 (進行中・剩52天)",
+        "summary": "台北 · 臺北市立美術館 (進行中・剩51天)",
         "source_url": "https://wekengo.tw/event/vzEfmz/ispylove-fa-xian-ai-gu-shi-ri",
         "tags": [
           "本週末",
@@ -6558,7 +7471,7 @@
           "end": "2027-04-30"
         },
         "business_hours": "",
-        "summary": "新北 · 里仁誠食市集 (進行中・剩121天)",
+        "summary": "新北 · 里仁誠食市集 (進行中・剩120天)",
         "source_url": "https://wekengo.tw/event/HTjGVt/fei-ba-meng-qin-yi-qi-ren-shi-tai-wan-meng-qin-li-ren-cheng",
         "tags": [
           "本週末",
@@ -6623,7 +7536,7 @@
           "end": "2027-08-29"
         },
         "business_hours": "",
-        "summary": "新北 · 新北市美術館 – 探索基地 L1、L2 (進行中・剩242天)",
+        "summary": "新北 · 新北市美術館 – 探索基地 L1、L2 (進行中・剩241天)",
         "source_url": "https://wekengo.tw/event/5g26QZ/dong-li-meng-gong-chang",
         "tags": [
           "本週末",
@@ -6657,7 +7570,7 @@
           "end": "2027-02-21"
         },
         "business_hours": "",
-        "summary": "台北 · 臺北市立美術館 兒童藝術教育中心 (進行中・剩53天)",
+        "summary": "台北 · 臺北市立美術館 兒童藝術教育中心 (進行中・剩52天)",
         "source_url": "https://wekengo.tw/event/9QeHFq/ding-shi-dao-lan-ispylove-fa-xian-ai",
         "tags": [
           "本週末",
@@ -6721,7 +7634,7 @@
           "end": "2027-03-07"
         },
         "business_hours": "",
-        "summary": "新北 · 新北市美術館 – 探索基地 L3 (進行中・剩67天)",
+        "summary": "新北 · 新北市美術館 – 探索基地 L3 (進行中・剩66天)",
         "source_url": "https://wekengo.tw/event/QHrKA4/xin-peng-you",
         "tags": [
           "本週末",
@@ -6817,7 +7730,7 @@
           "end": "2027-06-30"
         },
         "business_hours": "",
-        "summary": "新北 · 新北市 金山萬里溫泉區臺北市 北投區 紗帽山溫泉區臺北市 北投區 新北投溫泉區臺北市 北投區 陽明山溫泉區新北市 烏來區 烏來溫泉區宜蘭縣 礁溪鄉 礁溪溫泉區新竹縣 尖石鄉 內灣尖石溫泉區苗栗縣 泰安鄉 泰安溫泉區臺中市 烏日區 烏日溫泉區臺中市 和平區 谷關溫泉區臺中市 北屯區 大坑溫泉區南投縣 國姓鄉 北港溪溫泉區南投縣 信義鄉 東埔溫泉區臺南市 白河區 關子嶺溫泉區高雄市 六龜區 寶來不老溫泉區屏東縣 車城鄉 四重溪溫泉區臺東縣 卑南鄉 知本溫泉區花蓮縣 瑞穗鄉 瑞穗溫泉區花蓮縣 玉里鎮 安通溫泉區 (進行中・剩182天)",
+        "summary": "新北 · 新北市 金山萬里溫泉區臺北市 北投區 紗帽山溫泉區臺北市 北投區 新北投溫泉區臺北市 北投區 陽明山溫泉區新北市 烏來區 烏來溫泉區宜蘭縣 礁溪鄉 礁溪溫泉區新竹縣 尖石鄉 內灣尖石溫泉區苗栗縣 泰安鄉 泰安溫泉區臺中市 烏日區 烏日溫泉區臺中市 和平區 谷關溫泉區臺中市 北屯區 大坑溫泉區南投縣 國姓鄉 北港溪溫泉區南投縣 信義鄉 東埔溫泉區臺南市 白河區 關子嶺溫泉區高雄市 六龜區 寶來不老溫泉區屏東縣 車城鄉 四重溪溫泉區臺東縣 卑南鄉 知本溫泉區花蓮縣 瑞穗鄉 瑞穗溫泉區花蓮縣 玉里鎮 安通溫泉區 (進行中・剩181天)",
         "source_url": "https://wekengo.tw/event/gnU9HJ/20262027-tai-wan-hao-tang-wen-quan-mei-shi-jia-nian-hua",
         "tags": [
           "本週末",
@@ -6851,7 +7764,7 @@
           "end": "2027-01-03"
         },
         "business_hours": "",
-        "summary": "台北 · 郵政博物館臺北館特展室 (進行中・剩4天)",
+        "summary": "台北 · 郵政博物館臺北館特展室 (進行中・剩3天)",
         "source_url": "https://wekengo.tw/event/U5yaLW/cong-qian-cong-qian-hui-shuo-tong-hua-you-piao-te-zhan",
         "tags": [
           "本週末",
@@ -6883,7 +7796,7 @@
           "end": "2026-12-31"
         },
         "business_hours": "",
-        "summary": "台北 · 臺博館本館 (進行中・明天結束)",
+        "summary": "台北 · 臺博館本館 (進行中・今天結束)",
         "source_url": "https://wekengo.tw/event/snOY8j/hao-wu-zai-zhu-tuo-wei-hu-dong-shi-er-tong-xue-xi-huo-dong",
         "tags": [
           "跨年元旦連假"
@@ -6913,7 +7826,7 @@
           "end": "2027-02-21"
         },
         "business_hours": "",
-        "summary": "台北 · 萬華林宅3樓4樓 (進行中・剩53天)",
+        "summary": "台北 · 萬華林宅3樓4樓 (進行中・剩52天)",
         "source_url": "https://wekengo.tw/event/4yLIOl/20260705-shang-wu-can-fang-yu-yue",
         "tags": [
           "本週末",
@@ -6946,7 +7859,7 @@
           "end": "2027-01-31"
         },
         "business_hours": "",
-        "summary": "台北 · 大稻埕碼頭 (進行中・剩32天)",
+        "summary": "台北 · 大稻埕碼頭 (進行中・剩31天)",
         "source_url": "https://wekengo.tw/event/NhiqzX/da-dao-cheng-ma-tou-dan-shui-ma-tou-ding-qi-hang-ban-115-nia",
         "tags": [
           "本週末",
@@ -6954,6 +7867,38 @@
           "元旦連假"
         ],
         "image_url": "https://assets.kktix.io/upload_images/314163/IMG_0378_medium.JPG"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "861483edf0a3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.609855,
+          25.242925
+        ]
+      },
+      "properties": {
+        "title": "朱銘美術館「我喜歡在這裡」生態體驗區",
+        "category": "親子",
+        "categories": [
+          "親子"
+        ],
+        "venue_name": "朱銘美術館",
+        "period": {
+          "start": "2026-02-10",
+          "end": "2027-01-17"
+        },
+        "business_hours": "",
+        "summary": "新北 · 朱銘美術館 (進行中・剩17天)",
+        "source_url": "https://wekengo.tw/event/vhnMmz/zhu-ming-mei-shu-guan-wo-xi-huan-zai-zhe-li",
+        "tags": [
+          "本週末",
+          "跨年元旦連假",
+          "元旦連假"
+        ],
+        "image_url": "https://comet.noonspace.com/w62/ec/MsgInfo/我喜歡在這裡_官網展覽主視覺.jpg"
       }
     },
     {
@@ -6978,7 +7923,7 @@
           "end": "2027-02-21"
         },
         "business_hours": "",
-        "summary": "台北 · 關渡碼頭貨櫃市集 (進行中・剩53天)",
+        "summary": "台北 · 關渡碼頭貨櫃市集 (進行中・剩52天)",
         "source_url": "https://wekengo.tw/event/lNGhiG/kong-long-da-fu-huo-guan-du-tan-xian-le-yuan",
         "tags": [
           "本週末",
@@ -7011,7 +7956,7 @@
           "end": "2027-04-30"
         },
         "business_hours": "",
-        "summary": "台北 · 臺北市立動物園昆蟲館 (進行中・剩121天)",
+        "summary": "台北 · 臺北市立動物園昆蟲館 (進行中・剩120天)",
         "source_url": "https://wekengo.tw/event/QO5A48/kan-ni-shen-me-zui-lian-kun-chong-de-tou-deng-da-shi-te-zhan",
         "tags": [
           "本週末",
